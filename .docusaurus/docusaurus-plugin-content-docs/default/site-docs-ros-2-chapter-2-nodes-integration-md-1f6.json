@@ -1,0 +1,27 @@
+{
+  "id": "ros2/chapter-2-nodes-integration",
+  "title": "ROS 2 Nodes and Python Agent Integration",
+  "description": "Creating and running ROS 2 nodes using rclpy, connecting Python AI agents to robot controllers",
+  "source": "@site/docs/ros2/chapter-2-nodes-integration.md",
+  "sourceDirName": "ros2",
+  "slug": "/ros2/chapter-2-nodes-integration",
+  "permalink": "/Physical-ai-text-book/docs/ros2/chapter-2-nodes-integration",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/ros2/chapter-2-nodes-integration.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "ROS 2 Nodes and Python Agent Integration",
+    "description": "Creating and running ROS 2 nodes using rclpy, connecting Python AI agents to robot controllers"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Introduction to ROS 2 for Physical AI",
+    "permalink": "/Physical-ai-text-book/docs/ros2/chapter-1-intro-ros2"
+  },
+  "next": {
+    "title": "Modeling the Humanoid with URDF",
+    "permalink": "/Physical-ai-text-book/docs/ros2/chapter-3-urdf-modeling"
+  }
+}

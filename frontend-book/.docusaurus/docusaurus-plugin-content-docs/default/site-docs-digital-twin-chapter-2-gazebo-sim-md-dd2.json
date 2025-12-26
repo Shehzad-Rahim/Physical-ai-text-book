@@ -1,0 +1,18 @@
+{
+  "id": "digital-twin/chapter-2-gazebo-sim",
+  "title": "Physics Simulation with Gazebo",
+  "description": "Creating realistic physics simulations using Gazebo for robotics development",
+  "source": "@site/docs/digital-twin/chapter-2-gazebo-sim.md",
+  "sourceDirName": "digital-twin",
+  "slug": "/digital-twin/chapter-2-gazebo-sim",
+  "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-2-gazebo-sim",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/digital-twin/chapter-2-gazebo-sim.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Physics Simulation with Gazebo",
+    "description": "Creating realistic physics simulations using Gazebo for robotics development"
+  }
+}

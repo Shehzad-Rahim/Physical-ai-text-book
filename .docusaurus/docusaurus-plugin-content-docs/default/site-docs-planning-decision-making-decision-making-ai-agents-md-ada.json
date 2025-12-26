@@ -1,0 +1,27 @@
+{
+  "id": "planning-decision-making/decision-making-ai-agents",
+  "title": "Decision-Making with AI Agents",
+  "description": "Learning Objectives",
+  "source": "@site/docs/planning-decision-making/decision-making-ai-agents.md",
+  "sourceDirName": "planning-decision-making",
+  "slug": "/planning-decision-making/decision-making-ai-agents",
+  "permalink": "/Physical-ai-text-book/docs/planning-decision-making/decision-making-ai-agents",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/planning-decision-making/decision-making-ai-agents.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Decision-Making with AI Agents",
+    "sidebar_label": "Decision-Making with AI Agents"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Motion Planning & Trajectory Generation",
+    "permalink": "/Physical-ai-text-book/docs/planning-decision-making/motion-planning-trajectory-generation"
+  },
+  "next": {
+    "title": "Vision-Language-Action (VLA)",
+    "permalink": "/Physical-ai-text-book/docs/vision-language-action/"
+  }
+}

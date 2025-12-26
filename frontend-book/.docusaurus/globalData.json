@@ -1,0 +1,105 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/Physical-ai-text-book/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/Physical-ai-text-book/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "digital-twin/chapter-1-digital-twins",
+              "path": "/Physical-ai-text-book/docs/digital-twin/chapter-1-digital-twins"
+            },
+            {
+              "id": "digital-twin/chapter-2-gazebo-sim",
+              "path": "/Physical-ai-text-book/docs/digital-twin/chapter-2-gazebo-sim"
+            },
+            {
+              "id": "digital-twin/chapter-3-unity-env",
+              "path": "/Physical-ai-text-book/docs/digital-twin/chapter-3-unity-env"
+            },
+            {
+              "id": "digital-twin/chapter-4-sensor-sim",
+              "path": "/Physical-ai-text-book/docs/digital-twin/chapter-4-sensor-sim"
+            },
+            {
+              "id": "digital-twin/index",
+              "path": "/Physical-ai-text-book/docs/digital-twin/"
+            },
+            {
+              "id": "intro",
+              "path": "/Physical-ai-text-book/docs/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "perception/chapter-1-intro-perception",
+              "path": "/Physical-ai-text-book/docs/perception/chapter-1-intro-perception"
+            },
+            {
+              "id": "perception/chapter-2-vision-systems",
+              "path": "/Physical-ai-text-book/docs/perception/chapter-2-vision-systems"
+            },
+            {
+              "id": "perception/chapter-3-sensor-fusion",
+              "path": "/Physical-ai-text-book/docs/perception/chapter-3-sensor-fusion"
+            },
+            {
+              "id": "perception/index",
+              "path": "/Physical-ai-text-book/docs/perception/"
+            },
+            {
+              "id": "ros2/chapter-1-intro-ros2",
+              "path": "/Physical-ai-text-book/docs/ros2/chapter-1-intro-ros2"
+            },
+            {
+              "id": "ros2/chapter-2-nodes-integration",
+              "path": "/Physical-ai-text-book/docs/ros2/chapter-2-nodes-integration"
+            },
+            {
+              "id": "ros2/chapter-3-urdf-modeling",
+              "path": "/Physical-ai-text-book/docs/ros2/chapter-3-urdf-modeling"
+            },
+            {
+              "id": "ros2/index",
+              "path": "/Physical-ai-text-book/docs/ros2/"
+            },
+            {
+              "id": "vision-language-action/chapter-1-voice-to-action",
+              "path": "/Physical-ai-text-book/docs/vision-language-action/chapter-1-voice-to-action",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "vision-language-action/chapter-2-cognitive-planning",
+              "path": "/Physical-ai-text-book/docs/vision-language-action/chapter-2-cognitive-planning",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "vision-language-action/chapter-3-autonomous-humanoid",
+              "path": "/Physical-ai-text-book/docs/vision-language-action/chapter-3-autonomous-humanoid",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "vision-language-action/index",
+              "path": "/Physical-ai-text-book/docs/vision-language-action/",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/Physical-ai-text-book/docs/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

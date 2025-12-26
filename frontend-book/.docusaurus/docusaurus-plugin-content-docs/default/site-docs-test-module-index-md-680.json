@@ -1,0 +1,28 @@
+{
+  "id": "test-module/index",
+  "title": "Test Module",
+  "description": "This is a test module to verify that the auto-generated sidebar works correctly.",
+  "source": "@site/docs/test-module/index.md",
+  "sourceDirName": "test-module",
+  "slug": "/test-module/",
+  "permalink": "/Physical-ai-text-book/docs/test-module/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/test-module/index.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "sidebar_label": "Test Module",
+    "sidebar_position": 0
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Introduction",
+    "permalink": "/Physical-ai-text-book/docs/intro"
+  },
+  "next": {
+    "title": "Introduction",
+    "permalink": "/Physical-ai-text-book/docs/intro"
+  }
+}

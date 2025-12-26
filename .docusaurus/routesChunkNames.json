@@ -1,0 +1,110 @@
+{
+  "/Physical-ai-text-book/__docusaurus/debug-b18": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---physical-ai-text-book-docusaurus-debug-980-17c"
+    }
+  },
+  "/Physical-ai-text-book/__docusaurus/debug/config-d66": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---physical-ai-text-book-docusaurus-debug-980-17c"
+    }
+  },
+  "/Physical-ai-text-book/__docusaurus/debug/content-4d2": {
+    "__comp": "__comp---theme-debug-contentba-8-ce7",
+    "__context": {
+      "plugin": "plugin---physical-ai-text-book-docusaurus-debug-980-17c"
+    },
+    "allContent": "allContent---physical-ai-text-book-docusaurus-debug-content-246-025"
+  },
+  "/Physical-ai-text-book/__docusaurus/debug/globalData-488": {
+    "__comp": "__comp---theme-debug-global-dataede-0fa",
+    "__context": {
+      "plugin": "plugin---physical-ai-text-book-docusaurus-debug-980-17c"
+    }
+  },
+  "/Physical-ai-text-book/__docusaurus/debug/metadata-5a5": {
+    "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
+    "__context": {
+      "plugin": "plugin---physical-ai-text-book-docusaurus-debug-980-17c"
+    }
+  },
+  "/Physical-ai-text-book/__docusaurus/debug/registry-c8f": {
+    "__comp": "__comp---theme-debug-registry-679-501",
+    "__context": {
+      "plugin": "plugin---physical-ai-text-book-docusaurus-debug-980-17c"
+    }
+  },
+  "/Physical-ai-text-book/__docusaurus/debug/routes-64f": {
+    "__comp": "__comp---theme-debug-routes-946-699",
+    "__context": {
+      "plugin": "plugin---physical-ai-text-book-docusaurus-debug-980-17c"
+    }
+  },
+  "/Physical-ai-text-book/docs-8a3": {
+    "__comp": "__comp---theme-docs-root-5-e-9-0b6",
+    "__context": {
+      "plugin": "plugin---physical-ai-text-book-docs-168-308"
+    }
+  },
+  "/Physical-ai-text-book/docs-b66": {
+    "__comp": "__comp---theme-doc-version-roota-7-b-5de",
+    "version": "version---physical-ai-text-book-docs-935-a2d"
+  },
+  "/Physical-ai-text-book/docs-c7c": {
+    "__comp": "__comp---theme-doc-roota-94-67a"
+  },
+  "/Physical-ai-text-book/docs/intro-e42": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-text-book-docs-intro-0-e-3-9d2"
+  },
+  "/Physical-ai-text-book/docs/planning-decision-making/-684": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-text-book-docs-planning-decision-making-8-ef-da2"
+  },
+  "/Physical-ai-text-book/docs/planning-decision-making/decision-making-ai-agents-c46": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-text-book-docs-planning-decision-making-decision-making-ai-agentsada-6a4"
+  },
+  "/Physical-ai-text-book/docs/planning-decision-making/introduction-to-robot-planning-f70": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-text-book-docs-planning-decision-making-introduction-to-robot-planningb-28-030"
+  },
+  "/Physical-ai-text-book/docs/planning-decision-making/motion-planning-trajectory-generation-926": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-text-book-docs-planning-decision-making-motion-planning-trajectory-generationa-1-a-300"
+  },
+  "/Physical-ai-text-book/docs/ros2/-27f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-text-book-docs-ros-2-a-96-090"
+  },
+  "/Physical-ai-text-book/docs/ros2/chapter-1-intro-ros2-74d": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-text-book-docs-ros-2-chapter-1-intro-ros-2-a-59-d20"
+  },
+  "/Physical-ai-text-book/docs/ros2/chapter-2-nodes-integration-f01": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-text-book-docs-ros-2-chapter-2-nodes-integration-1-f-6-6ec"
+  },
+  "/Physical-ai-text-book/docs/ros2/chapter-3-urdf-modeling-85d": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-text-book-docs-ros-2-chapter-3-urdf-modeling-1-b-5-ea8"
+  },
+  "/Physical-ai-text-book/docs/vision-language-action/-92c": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-text-book-docs-vision-language-action-b-8-b-03c"
+  },
+  "/Physical-ai-text-book/docs/vision-language-action/chapter-1-voice-to-action-378": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-text-book-docs-vision-language-action-chapter-1-voice-to-action-225-c0a"
+  },
+  "/Physical-ai-text-book/docs/vision-language-action/chapter-2-cognitive-planning-90c": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-text-book-docs-vision-language-action-chapter-2-cognitive-planning-0-f-7-04d"
+  },
+  "/Physical-ai-text-book/docs/vision-language-action/chapter-3-autonomous-humanoid-900": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-text-book-docs-vision-language-action-chapter-3-autonomous-humanoida-2-f-936"
+  }
+}

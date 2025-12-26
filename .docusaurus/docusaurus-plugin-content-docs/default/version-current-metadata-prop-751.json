@@ -1,0 +1,209 @@
+{
+  "pluginId": "default",
+  "version": "current",
+  "label": "Next",
+  "banner": null,
+  "badge": false,
+  "noIndex": false,
+  "className": "docs-version-current",
+  "isLast": true,
+  "docsSidebars": {
+    "tutorialSidebar": [
+      {
+        "type": "link",
+        "label": "Introduction",
+        "href": "/Physical-ai-text-book/docs/intro",
+        "docId": "intro",
+        "unlisted": false
+      },
+      {
+        "type": "category",
+        "label": "The Robotic Nervous System (ROS 2)",
+        "items": [
+          {
+            "type": "link",
+            "label": "The Robotic Nervous System (ROS 2)",
+            "href": "/Physical-ai-text-book/docs/ros2/",
+            "docId": "ros2/index",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Introduction to ROS 2 for Physical AI",
+            "href": "/Physical-ai-text-book/docs/ros2/chapter-1-intro-ros2",
+            "docId": "ros2/chapter-1-intro-ros2",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "ROS 2 Nodes and Python Agent Integration",
+            "href": "/Physical-ai-text-book/docs/ros2/chapter-2-nodes-integration",
+            "docId": "ros2/chapter-2-nodes-integration",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Modeling the Humanoid with URDF",
+            "href": "/Physical-ai-text-book/docs/ros2/chapter-3-urdf-modeling",
+            "docId": "ros2/chapter-3-urdf-modeling",
+            "unlisted": false
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      },
+      {
+        "type": "category",
+        "label": "Planning & Decision-Making for Physical AI",
+        "items": [
+          {
+            "type": "link",
+            "label": "Planning & Decision-Making for Physical AI",
+            "href": "/Physical-ai-text-book/docs/planning-decision-making/",
+            "docId": "planning-decision-making/index",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Introduction to Robot Planning",
+            "href": "/Physical-ai-text-book/docs/planning-decision-making/introduction-to-robot-planning",
+            "docId": "planning-decision-making/introduction-to-robot-planning",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Motion Planning & Trajectory Generation",
+            "href": "/Physical-ai-text-book/docs/planning-decision-making/motion-planning-trajectory-generation",
+            "docId": "planning-decision-making/motion-planning-trajectory-generation",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Decision-Making with AI Agents",
+            "href": "/Physical-ai-text-book/docs/planning-decision-making/decision-making-ai-agents",
+            "docId": "planning-decision-making/decision-making-ai-agents",
+            "unlisted": false
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      },
+      {
+        "type": "category",
+        "label": "Vision-Language-Action (VLA)",
+        "items": [
+          {
+            "type": "link",
+            "label": "Vision-Language-Action (VLA)",
+            "href": "/Physical-ai-text-book/docs/vision-language-action/",
+            "docId": "vision-language-action/index",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Voice-to-Action Systems",
+            "href": "/Physical-ai-text-book/docs/vision-language-action/chapter-1-voice-to-action",
+            "docId": "vision-language-action/chapter-1-voice-to-action",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Cognitive Planning in VLA Systems",
+            "href": "/Physical-ai-text-book/docs/vision-language-action/chapter-2-cognitive-planning",
+            "docId": "vision-language-action/chapter-2-cognitive-planning",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Autonomous Humanoid Control",
+            "href": "/Physical-ai-text-book/docs/vision-language-action/chapter-3-autonomous-humanoid",
+            "docId": "vision-language-action/chapter-3-autonomous-humanoid",
+            "unlisted": false
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      }
+    ]
+  },
+  "docs": {
+    "intro": {
+      "id": "intro",
+      "title": "Introduction",
+      "description": "Welcome to the Physical AI Textbook, a comprehensive guide to integrating AI and robotics systems.",
+      "sidebar": "tutorialSidebar"
+    },
+    "planning-decision-making/decision-making-ai-agents": {
+      "id": "planning-decision-making/decision-making-ai-agents",
+      "title": "Decision-Making with AI Agents",
+      "description": "Learning Objectives",
+      "sidebar": "tutorialSidebar"
+    },
+    "planning-decision-making/index": {
+      "id": "planning-decision-making/index",
+      "title": "Planning & Decision-Making for Physical AI",
+      "description": "Welcome to the module on Planning & Decision-Making for Physical AI. This module covers the fundamental concepts and techniques used in robot planning and AI decision-making systems.",
+      "sidebar": "tutorialSidebar"
+    },
+    "planning-decision-making/introduction-to-robot-planning": {
+      "id": "planning-decision-making/introduction-to-robot-planning",
+      "title": "Introduction to Robot Planning",
+      "description": "Learning Objectives",
+      "sidebar": "tutorialSidebar"
+    },
+    "planning-decision-making/motion-planning-trajectory-generation": {
+      "id": "planning-decision-making/motion-planning-trajectory-generation",
+      "title": "Motion Planning & Trajectory Generation",
+      "description": "Learning Objectives",
+      "sidebar": "tutorialSidebar"
+    },
+    "ros2/chapter-1-intro-ros2": {
+      "id": "ros2/chapter-1-intro-ros2",
+      "title": "Introduction to ROS 2 for Physical AI",
+      "description": "Understanding ROS 2 as the middleware nervous system for humanoid robots and how it enables embodied intelligence",
+      "sidebar": "tutorialSidebar"
+    },
+    "ros2/chapter-2-nodes-integration": {
+      "id": "ros2/chapter-2-nodes-integration",
+      "title": "ROS 2 Nodes and Python Agent Integration",
+      "description": "Creating and running ROS 2 nodes using rclpy, connecting Python AI agents to robot controllers",
+      "sidebar": "tutorialSidebar"
+    },
+    "ros2/chapter-3-urdf-modeling": {
+      "id": "ros2/chapter-3-urdf-modeling",
+      "title": "Modeling the Humanoid with URDF",
+      "description": "Understanding and creating URDF models for humanoid robots, including links, joints, and validation",
+      "sidebar": "tutorialSidebar"
+    },
+    "ros2/index": {
+      "id": "ros2/index",
+      "title": "The Robotic Nervous System (ROS 2)",
+      "description": "Welcome to the ROS 2 module for AI engineers transitioning to robotics. This module will help you understand ROS 2 as the middleware \"nervous system\" for humanoid robots and enable communication between AI agents and physical robot controllers.",
+      "sidebar": "tutorialSidebar"
+    },
+    "vision-language-action/chapter-1-voice-to-action": {
+      "id": "vision-language-action/chapter-1-voice-to-action",
+      "title": "Voice-to-Action Systems",
+      "description": "Learning Objectives",
+      "sidebar": "tutorialSidebar"
+    },
+    "vision-language-action/chapter-2-cognitive-planning": {
+      "id": "vision-language-action/chapter-2-cognitive-planning",
+      "title": "Cognitive Planning in VLA Systems",
+      "description": "Learning Objectives",
+      "sidebar": "tutorialSidebar"
+    },
+    "vision-language-action/chapter-3-autonomous-humanoid": {
+      "id": "vision-language-action/chapter-3-autonomous-humanoid",
+      "title": "Autonomous Humanoid Control",
+      "description": "Learning Objectives",
+      "sidebar": "tutorialSidebar"
+    },
+    "vision-language-action/index": {
+      "id": "vision-language-action/index",
+      "title": "Vision-Language-Action (VLA)",
+      "description": "Welcome to the module on Vision-Language-Action (VLA) systems. This module covers the fundamental concepts and techniques used in intelligent systems that integrate visual perception, language processing, and action execution to create sophisticated AI agents.",
+      "sidebar": "tutorialSidebar"
+    }
+  }
+}

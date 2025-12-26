@@ -1,0 +1,27 @@
+{
+  "id": "planning-decision-making/motion-planning-trajectory-generation",
+  "title": "Motion Planning & Trajectory Generation",
+  "description": "Learning Objectives",
+  "source": "@site/docs/planning-decision-making/motion-planning-trajectory-generation.md",
+  "sourceDirName": "planning-decision-making",
+  "slug": "/planning-decision-making/motion-planning-trajectory-generation",
+  "permalink": "/Physical-ai-text-book/docs/planning-decision-making/motion-planning-trajectory-generation",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/planning-decision-making/motion-planning-trajectory-generation.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Motion Planning & Trajectory Generation",
+    "sidebar_label": "Motion Planning & Trajectory Generation"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Introduction to Robot Planning",
+    "permalink": "/Physical-ai-text-book/docs/planning-decision-making/introduction-to-robot-planning"
+  },
+  "next": {
+    "title": "Decision-Making with AI Agents",
+    "permalink": "/Physical-ai-text-book/docs/planning-decision-making/decision-making-ai-agents"
+  }
+}

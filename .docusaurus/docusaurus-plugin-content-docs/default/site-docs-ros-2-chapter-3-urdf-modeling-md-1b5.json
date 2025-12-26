@@ -1,0 +1,27 @@
+{
+  "id": "ros2/chapter-3-urdf-modeling",
+  "title": "Modeling the Humanoid with URDF",
+  "description": "Understanding and creating URDF models for humanoid robots, including links, joints, and validation",
+  "source": "@site/docs/ros2/chapter-3-urdf-modeling.md",
+  "sourceDirName": "ros2",
+  "slug": "/ros2/chapter-3-urdf-modeling",
+  "permalink": "/Physical-ai-text-book/docs/ros2/chapter-3-urdf-modeling",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/ros2/chapter-3-urdf-modeling.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Modeling the Humanoid with URDF",
+    "description": "Understanding and creating URDF models for humanoid robots, including links, joints, and validation"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "ROS 2 Nodes and Python Agent Integration",
+    "permalink": "/Physical-ai-text-book/docs/ros2/chapter-2-nodes-integration"
+  },
+  "next": {
+    "title": "Planning & Decision-Making for Physical AI",
+    "permalink": "/Physical-ai-text-book/docs/planning-decision-making/"
+  }
+}

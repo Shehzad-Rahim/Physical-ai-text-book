@@ -1,0 +1,465 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "loadedVersions": [
+        {
+          "versionName": "current",
+          "label": "Next",
+          "banner": null,
+          "badge": false,
+          "noIndex": false,
+          "className": "docs-version-current",
+          "path": "/Physical-ai-text-book/docs",
+          "tagsPath": "/Physical-ai-text-book/docs/tags",
+          "editUrl": "https://github.com/your-username/your-repo/edit/main/docs",
+          "editUrlLocalized": "https://github.com/your-username/your-repo/edit/main/i18n/en/docusaurus-plugin-content-docs/current",
+          "isLast": true,
+          "routePriority": -1,
+          "sidebarFilePath": "C:\\Users\\Fine Gallery\\OneDrive\\Desktop\\Physical-ai-text-book\\sidebars.js",
+          "contentPath": "C:\\Users\\Fine Gallery\\OneDrive\\Desktop\\Physical-ai-text-book\\docs",
+          "contentPathLocalized": "C:\\Users\\Fine Gallery\\OneDrive\\Desktop\\Physical-ai-text-book\\i18n\\en\\docusaurus-plugin-content-docs\\current",
+          "docs": [
+            {
+              "id": "intro",
+              "title": "Introduction",
+              "description": "Welcome to the Physical AI Textbook, a comprehensive guide to integrating AI and robotics systems.",
+              "source": "@site/docs/intro.md",
+              "sourceDirName": ".",
+              "slug": "/intro",
+              "permalink": "/Physical-ai-text-book/docs/intro",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/intro.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 1,
+              "frontMatter": {
+                "sidebar_position": 1
+              },
+              "sidebar": "tutorialSidebar",
+              "next": {
+                "title": "The Robotic Nervous System (ROS 2)",
+                "permalink": "/Physical-ai-text-book/docs/ros2/"
+              }
+            },
+            {
+              "id": "planning-decision-making/decision-making-ai-agents",
+              "title": "Decision-Making with AI Agents",
+              "description": "Learning Objectives",
+              "source": "@site/docs/planning-decision-making/decision-making-ai-agents.md",
+              "sourceDirName": "planning-decision-making",
+              "slug": "/planning-decision-making/decision-making-ai-agents",
+              "permalink": "/Physical-ai-text-book/docs/planning-decision-making/decision-making-ai-agents",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/planning-decision-making/decision-making-ai-agents.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "title": "Decision-Making with AI Agents",
+                "sidebar_label": "Decision-Making with AI Agents"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Motion Planning & Trajectory Generation",
+                "permalink": "/Physical-ai-text-book/docs/planning-decision-making/motion-planning-trajectory-generation"
+              },
+              "next": {
+                "title": "Vision-Language-Action (VLA)",
+                "permalink": "/Physical-ai-text-book/docs/vision-language-action/"
+              }
+            },
+            {
+              "id": "planning-decision-making/index",
+              "title": "Planning & Decision-Making for Physical AI",
+              "description": "Welcome to the module on Planning & Decision-Making for Physical AI. This module covers the fundamental concepts and techniques used in robot planning and AI decision-making systems.",
+              "source": "@site/docs/planning-decision-making/index.md",
+              "sourceDirName": "planning-decision-making",
+              "slug": "/planning-decision-making/",
+              "permalink": "/Physical-ai-text-book/docs/planning-decision-making/",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/planning-decision-making/index.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "title": "Planning & Decision-Making for Physical AI",
+                "sidebar_label": "Planning & Decision-Making for Physical AI"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Modeling the Humanoid with URDF",
+                "permalink": "/Physical-ai-text-book/docs/ros2/chapter-3-urdf-modeling"
+              },
+              "next": {
+                "title": "Introduction to Robot Planning",
+                "permalink": "/Physical-ai-text-book/docs/planning-decision-making/introduction-to-robot-planning"
+              }
+            },
+            {
+              "id": "planning-decision-making/introduction-to-robot-planning",
+              "title": "Introduction to Robot Planning",
+              "description": "Learning Objectives",
+              "source": "@site/docs/planning-decision-making/introduction-to-robot-planning.md",
+              "sourceDirName": "planning-decision-making",
+              "slug": "/planning-decision-making/introduction-to-robot-planning",
+              "permalink": "/Physical-ai-text-book/docs/planning-decision-making/introduction-to-robot-planning",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/planning-decision-making/introduction-to-robot-planning.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "title": "Introduction to Robot Planning",
+                "sidebar_label": "Introduction to Robot Planning"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Planning & Decision-Making for Physical AI",
+                "permalink": "/Physical-ai-text-book/docs/planning-decision-making/"
+              },
+              "next": {
+                "title": "Motion Planning & Trajectory Generation",
+                "permalink": "/Physical-ai-text-book/docs/planning-decision-making/motion-planning-trajectory-generation"
+              }
+            },
+            {
+              "id": "planning-decision-making/motion-planning-trajectory-generation",
+              "title": "Motion Planning & Trajectory Generation",
+              "description": "Learning Objectives",
+              "source": "@site/docs/planning-decision-making/motion-planning-trajectory-generation.md",
+              "sourceDirName": "planning-decision-making",
+              "slug": "/planning-decision-making/motion-planning-trajectory-generation",
+              "permalink": "/Physical-ai-text-book/docs/planning-decision-making/motion-planning-trajectory-generation",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/planning-decision-making/motion-planning-trajectory-generation.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "title": "Motion Planning & Trajectory Generation",
+                "sidebar_label": "Motion Planning & Trajectory Generation"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Introduction to Robot Planning",
+                "permalink": "/Physical-ai-text-book/docs/planning-decision-making/introduction-to-robot-planning"
+              },
+              "next": {
+                "title": "Decision-Making with AI Agents",
+                "permalink": "/Physical-ai-text-book/docs/planning-decision-making/decision-making-ai-agents"
+              }
+            },
+            {
+              "id": "ros2/chapter-1-intro-ros2",
+              "title": "Introduction to ROS 2 for Physical AI",
+              "description": "Understanding ROS 2 as the middleware nervous system for humanoid robots and how it enables embodied intelligence",
+              "source": "@site/docs/ros2/chapter-1-intro-ros2.md",
+              "sourceDirName": "ros2",
+              "slug": "/ros2/chapter-1-intro-ros2",
+              "permalink": "/Physical-ai-text-book/docs/ros2/chapter-1-intro-ros2",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/ros2/chapter-1-intro-ros2.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "title": "Introduction to ROS 2 for Physical AI",
+                "description": "Understanding ROS 2 as the middleware nervous system for humanoid robots and how it enables embodied intelligence"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "The Robotic Nervous System (ROS 2)",
+                "permalink": "/Physical-ai-text-book/docs/ros2/"
+              },
+              "next": {
+                "title": "ROS 2 Nodes and Python Agent Integration",
+                "permalink": "/Physical-ai-text-book/docs/ros2/chapter-2-nodes-integration"
+              }
+            },
+            {
+              "id": "ros2/chapter-2-nodes-integration",
+              "title": "ROS 2 Nodes and Python Agent Integration",
+              "description": "Creating and running ROS 2 nodes using rclpy, connecting Python AI agents to robot controllers",
+              "source": "@site/docs/ros2/chapter-2-nodes-integration.md",
+              "sourceDirName": "ros2",
+              "slug": "/ros2/chapter-2-nodes-integration",
+              "permalink": "/Physical-ai-text-book/docs/ros2/chapter-2-nodes-integration",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/ros2/chapter-2-nodes-integration.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "title": "ROS 2 Nodes and Python Agent Integration",
+                "description": "Creating and running ROS 2 nodes using rclpy, connecting Python AI agents to robot controllers"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Introduction to ROS 2 for Physical AI",
+                "permalink": "/Physical-ai-text-book/docs/ros2/chapter-1-intro-ros2"
+              },
+              "next": {
+                "title": "Modeling the Humanoid with URDF",
+                "permalink": "/Physical-ai-text-book/docs/ros2/chapter-3-urdf-modeling"
+              }
+            },
+            {
+              "id": "ros2/chapter-3-urdf-modeling",
+              "title": "Modeling the Humanoid with URDF",
+              "description": "Understanding and creating URDF models for humanoid robots, including links, joints, and validation",
+              "source": "@site/docs/ros2/chapter-3-urdf-modeling.md",
+              "sourceDirName": "ros2",
+              "slug": "/ros2/chapter-3-urdf-modeling",
+              "permalink": "/Physical-ai-text-book/docs/ros2/chapter-3-urdf-modeling",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/ros2/chapter-3-urdf-modeling.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "title": "Modeling the Humanoid with URDF",
+                "description": "Understanding and creating URDF models for humanoid robots, including links, joints, and validation"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "ROS 2 Nodes and Python Agent Integration",
+                "permalink": "/Physical-ai-text-book/docs/ros2/chapter-2-nodes-integration"
+              },
+              "next": {
+                "title": "Planning & Decision-Making for Physical AI",
+                "permalink": "/Physical-ai-text-book/docs/planning-decision-making/"
+              }
+            },
+            {
+              "id": "ros2/index",
+              "title": "The Robotic Nervous System (ROS 2)",
+              "description": "Welcome to the ROS 2 module for AI engineers transitioning to robotics. This module will help you understand ROS 2 as the middleware \"nervous system\" for humanoid robots and enable communication between AI agents and physical robot controllers.",
+              "source": "@site/docs/ros2/index.md",
+              "sourceDirName": "ros2",
+              "slug": "/ros2/",
+              "permalink": "/Physical-ai-text-book/docs/ros2/",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/ros2/index.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {},
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Introduction",
+                "permalink": "/Physical-ai-text-book/docs/intro"
+              },
+              "next": {
+                "title": "Introduction to ROS 2 for Physical AI",
+                "permalink": "/Physical-ai-text-book/docs/ros2/chapter-1-intro-ros2"
+              }
+            },
+            {
+              "id": "vision-language-action/chapter-1-voice-to-action",
+              "title": "Voice-to-Action Systems",
+              "description": "Learning Objectives",
+              "source": "@site/docs/vision-language-action/chapter-1-voice-to-action.md",
+              "sourceDirName": "vision-language-action",
+              "slug": "/vision-language-action/chapter-1-voice-to-action",
+              "permalink": "/Physical-ai-text-book/docs/vision-language-action/chapter-1-voice-to-action",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/vision-language-action/chapter-1-voice-to-action.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "title": "Voice-to-Action Systems",
+                "sidebar_label": "Voice-to-Action Systems"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Vision-Language-Action (VLA)",
+                "permalink": "/Physical-ai-text-book/docs/vision-language-action/"
+              },
+              "next": {
+                "title": "Cognitive Planning in VLA Systems",
+                "permalink": "/Physical-ai-text-book/docs/vision-language-action/chapter-2-cognitive-planning"
+              }
+            },
+            {
+              "id": "vision-language-action/chapter-2-cognitive-planning",
+              "title": "Cognitive Planning in VLA Systems",
+              "description": "Learning Objectives",
+              "source": "@site/docs/vision-language-action/chapter-2-cognitive-planning.md",
+              "sourceDirName": "vision-language-action",
+              "slug": "/vision-language-action/chapter-2-cognitive-planning",
+              "permalink": "/Physical-ai-text-book/docs/vision-language-action/chapter-2-cognitive-planning",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/vision-language-action/chapter-2-cognitive-planning.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "title": "Cognitive Planning in VLA Systems",
+                "sidebar_label": "Cognitive Planning in VLA Systems"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Voice-to-Action Systems",
+                "permalink": "/Physical-ai-text-book/docs/vision-language-action/chapter-1-voice-to-action"
+              },
+              "next": {
+                "title": "Autonomous Humanoid Control",
+                "permalink": "/Physical-ai-text-book/docs/vision-language-action/chapter-3-autonomous-humanoid"
+              }
+            },
+            {
+              "id": "vision-language-action/chapter-3-autonomous-humanoid",
+              "title": "Autonomous Humanoid Control",
+              "description": "Learning Objectives",
+              "source": "@site/docs/vision-language-action/chapter-3-autonomous-humanoid.md",
+              "sourceDirName": "vision-language-action",
+              "slug": "/vision-language-action/chapter-3-autonomous-humanoid",
+              "permalink": "/Physical-ai-text-book/docs/vision-language-action/chapter-3-autonomous-humanoid",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/vision-language-action/chapter-3-autonomous-humanoid.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "title": "Autonomous Humanoid Control",
+                "sidebar_label": "Autonomous Humanoid Control"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Cognitive Planning in VLA Systems",
+                "permalink": "/Physical-ai-text-book/docs/vision-language-action/chapter-2-cognitive-planning"
+              }
+            },
+            {
+              "id": "vision-language-action/index",
+              "title": "Vision-Language-Action (VLA)",
+              "description": "Welcome to the module on Vision-Language-Action (VLA) systems. This module covers the fundamental concepts and techniques used in intelligent systems that integrate visual perception, language processing, and action execution to create sophisticated AI agents.",
+              "source": "@site/docs/vision-language-action/index.md",
+              "sourceDirName": "vision-language-action",
+              "slug": "/vision-language-action/",
+              "permalink": "/Physical-ai-text-book/docs/vision-language-action/",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/vision-language-action/index.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "title": "Vision-Language-Action (VLA)",
+                "sidebar_label": "Vision-Language-Action (VLA)"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Decision-Making with AI Agents",
+                "permalink": "/Physical-ai-text-book/docs/planning-decision-making/decision-making-ai-agents"
+              },
+              "next": {
+                "title": "Voice-to-Action Systems",
+                "permalink": "/Physical-ai-text-book/docs/vision-language-action/chapter-1-voice-to-action"
+              }
+            }
+          ],
+          "drafts": [],
+          "sidebars": {
+            "tutorialSidebar": [
+              {
+                "type": "doc",
+                "id": "intro"
+              },
+              {
+                "type": "category",
+                "label": "The Robotic Nervous System (ROS 2)",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "ros2/index"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "ros2/chapter-1-intro-ros2"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "ros2/chapter-2-nodes-integration"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "ros2/chapter-3-urdf-modeling"
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              },
+              {
+                "type": "category",
+                "label": "Planning & Decision-Making for Physical AI",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "planning-decision-making/index"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "planning-decision-making/introduction-to-robot-planning"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "planning-decision-making/motion-planning-trajectory-generation"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "planning-decision-making/decision-making-ai-agents"
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              },
+              {
+                "type": "category",
+                "label": "Vision-Language-Action (VLA)",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "vision-language-action/index"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "vision-language-action/chapter-1-voice-to-action"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "vision-language-action/chapter-2-cognitive-planning"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "vision-language-action/chapter-3-autonomous-humanoid"
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "docusaurus-plugin-content-blog": {
+    "default": {
+      "blogSidebarTitle": "Recent posts",
+      "blogPosts": [],
+      "blogListPaginated": [],
+      "blogTags": {},
+      "blogTagsListPath": "/Physical-ai-text-book/blog/tags",
+      "blogTagsPaginated": []
+    }
+  },
+  "docusaurus-plugin-content-pages": {
+    "default": null
+  },
+  "docusaurus-plugin-debug": {},
+  "docusaurus-theme-classic": {},
+  "docusaurus-bootstrap-plugin": {},
+  "docusaurus-mdx-fallback-plugin": {}
+}

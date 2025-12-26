@@ -1,0 +1,18 @@
+{
+  "id": "digital-twin/chapter-4-sensor-sim",
+  "title": "Simulating Sensors (LiDAR, Depth Cameras, IMUs)",
+  "description": "Creating realistic sensor simulations for robotics perception and navigation",
+  "source": "@site/docs/digital-twin/chapter-4-sensor-sim.md",
+  "sourceDirName": "digital-twin",
+  "slug": "/digital-twin/chapter-4-sensor-sim",
+  "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-4-sensor-sim",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/digital-twin/chapter-4-sensor-sim.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Simulating Sensors (LiDAR, Depth Cameras, IMUs)",
+    "description": "Creating realistic sensor simulations for robotics perception and navigation"
+  }
+}

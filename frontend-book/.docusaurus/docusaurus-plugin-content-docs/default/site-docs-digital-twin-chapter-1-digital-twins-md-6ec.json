@@ -1,0 +1,18 @@
+{
+  "id": "digital-twin/chapter-1-digital-twins",
+  "title": "Digital Twins for Physical AI",
+  "description": "Understanding digital twin concepts and their application to Physical AI and robotics",
+  "source": "@site/docs/digital-twin/chapter-1-digital-twins.md",
+  "sourceDirName": "digital-twin",
+  "slug": "/digital-twin/chapter-1-digital-twins",
+  "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-1-digital-twins",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/digital-twin/chapter-1-digital-twins.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Digital Twins for Physical AI",
+    "description": "Understanding digital twin concepts and their application to Physical AI and robotics"
+  }
+}

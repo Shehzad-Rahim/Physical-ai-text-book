@@ -1,0 +1,93 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/Physical-ai-text-book/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/Physical-ai-text-book/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "intro",
+              "path": "/Physical-ai-text-book/docs/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "planning-decision-making/decision-making-ai-agents",
+              "path": "/Physical-ai-text-book/docs/planning-decision-making/decision-making-ai-agents",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "planning-decision-making/index",
+              "path": "/Physical-ai-text-book/docs/planning-decision-making/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "planning-decision-making/introduction-to-robot-planning",
+              "path": "/Physical-ai-text-book/docs/planning-decision-making/introduction-to-robot-planning",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "planning-decision-making/motion-planning-trajectory-generation",
+              "path": "/Physical-ai-text-book/docs/planning-decision-making/motion-planning-trajectory-generation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "ros2/chapter-1-intro-ros2",
+              "path": "/Physical-ai-text-book/docs/ros2/chapter-1-intro-ros2",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "ros2/chapter-2-nodes-integration",
+              "path": "/Physical-ai-text-book/docs/ros2/chapter-2-nodes-integration",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "ros2/chapter-3-urdf-modeling",
+              "path": "/Physical-ai-text-book/docs/ros2/chapter-3-urdf-modeling",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "ros2/index",
+              "path": "/Physical-ai-text-book/docs/ros2/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "vision-language-action/chapter-1-voice-to-action",
+              "path": "/Physical-ai-text-book/docs/vision-language-action/chapter-1-voice-to-action",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "vision-language-action/chapter-2-cognitive-planning",
+              "path": "/Physical-ai-text-book/docs/vision-language-action/chapter-2-cognitive-planning",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "vision-language-action/chapter-3-autonomous-humanoid",
+              "path": "/Physical-ai-text-book/docs/vision-language-action/chapter-3-autonomous-humanoid",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "vision-language-action/index",
+              "path": "/Physical-ai-text-book/docs/vision-language-action/",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/Physical-ai-text-book/docs/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

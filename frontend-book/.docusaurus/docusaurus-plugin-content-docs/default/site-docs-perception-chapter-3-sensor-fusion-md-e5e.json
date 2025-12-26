@@ -1,0 +1,19 @@
+{
+  "id": "perception/chapter-3-sensor-fusion",
+  "title": "Chapter 3 - Sensor Fusion for Embodied Intelligence",
+  "description": "Learn to combine multiple sensor inputs for robust perception in robotics",
+  "source": "@site/docs/perception/chapter-3-sensor-fusion.md",
+  "sourceDirName": "perception",
+  "slug": "/perception/chapter-3-sensor-fusion",
+  "permalink": "/Physical-ai-text-book/docs/perception/chapter-3-sensor-fusion",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/perception/chapter-3-sensor-fusion.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Chapter 3 - Sensor Fusion for Embodied Intelligence",
+    "sidebar_label": "Sensor Fusion for Embodied Intelligence",
+    "description": "Learn to combine multiple sensor inputs for robust perception in robotics"
+  }
+}

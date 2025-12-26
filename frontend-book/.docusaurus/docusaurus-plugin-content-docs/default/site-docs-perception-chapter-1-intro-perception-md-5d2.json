@@ -1,0 +1,19 @@
+{
+  "id": "perception/chapter-1-intro-perception",
+  "title": "Chapter 1 - Introduction to Robot Perception",
+  "description": "Learn fundamental concepts of robot perception for physical AI applications",
+  "source": "@site/docs/perception/chapter-1-intro-perception.md",
+  "sourceDirName": "perception",
+  "slug": "/perception/chapter-1-intro-perception",
+  "permalink": "/Physical-ai-text-book/docs/perception/chapter-1-intro-perception",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/perception/chapter-1-intro-perception.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Chapter 1 - Introduction to Robot Perception",
+    "sidebar_label": "Introduction to Robot Perception",
+    "description": "Learn fundamental concepts of robot perception for physical AI applications"
+  }
+}

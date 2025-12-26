@@ -1,0 +1,27 @@
+{
+  "id": "digital-twin/chapter-3-unity-env",
+  "title": "High-Fidelity Environments with Unity",
+  "description": "Creating photorealistic simulation environments using Unity for robotics perception",
+  "source": "@site/docs/digital-twin/chapter-3-unity-env.md",
+  "sourceDirName": "digital-twin",
+  "slug": "/digital-twin/chapter-3-unity-env",
+  "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-3-unity-env",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/digital-twin/chapter-3-unity-env.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "High-Fidelity Environments with Unity",
+    "description": "Creating photorealistic simulation environments using Unity for robotics perception"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Physics Simulation with Gazebo",
+    "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-2-gazebo-sim"
+  },
+  "next": {
+    "title": "Simulating Sensors (LiDAR, Depth Cameras, IMUs)",
+    "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-4-sensor-sim"
+  }
+}

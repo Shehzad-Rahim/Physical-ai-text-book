@@ -1,0 +1,247 @@
+{
+  "entrypoints": [
+    "main"
+  ],
+  "origins": {
+    "237": [
+      237
+    ],
+    "17896441": [
+      869,
+      401
+    ],
+    "main": [
+      354,
+      869,
+      792
+    ],
+    "runtime~main": [
+      792,
+      869,
+      354
+    ],
+    "0e384e19": [
+      976
+    ],
+    "168b553e": [
+      730
+    ],
+    "1b5a0042": [
+      802
+    ],
+    "1f6e4c96": [
+      491
+    ],
+    "5e95c892": [
+      647
+    ],
+    "8ef1a45e": [
+      604
+    ],
+    "935f2afb": [
+      581
+    ],
+    "a1a39184": [
+      883
+    ],
+    "a595dbd6": [
+      263
+    ],
+    "a7bd4aaa": [
+      98
+    ],
+    "a94703ab": [
+      869,
+      48
+    ],
+    "a96b59cb": [
+      100
+    ],
+    "ada0aaee": [
+      215
+    ],
+    "b283f5b4": [
+      797
+    ],
+    "styles": [
+      48,
+      354,
+      401,
+      792,
+      869
+    ]
+  },
+  "assets": {
+    "48": {
+      "js": [
+        {
+          "file": "assets/js/a94703ab.ffa45ee9.js",
+          "hash": "68692084ee14c55e",
+          "publicPath": "/Physical-ai-text-book/assets/js/a94703ab.ffa45ee9.js"
+        }
+      ]
+    },
+    "98": {
+      "js": [
+        {
+          "file": "assets/js/a7bd4aaa.f9616cef.js",
+          "hash": "4797459d0a9f39db",
+          "publicPath": "/Physical-ai-text-book/assets/js/a7bd4aaa.f9616cef.js"
+        }
+      ]
+    },
+    "100": {
+      "js": [
+        {
+          "file": "assets/js/a96b59cb.82f3eafe.js",
+          "hash": "b88abc2e5f4e7185",
+          "publicPath": "/Physical-ai-text-book/assets/js/a96b59cb.82f3eafe.js"
+        }
+      ]
+    },
+    "215": {
+      "js": [
+        {
+          "file": "assets/js/ada0aaee.382eed25.js",
+          "hash": "68ae8cebd3ebe0c9",
+          "publicPath": "/Physical-ai-text-book/assets/js/ada0aaee.382eed25.js"
+        }
+      ]
+    },
+    "237": {
+      "js": [
+        {
+          "file": "assets/js/237.bf661ee5.js",
+          "hash": "8773ea107c08419f",
+          "publicPath": "/Physical-ai-text-book/assets/js/237.bf661ee5.js"
+        }
+      ]
+    },
+    "263": {
+      "js": [
+        {
+          "file": "assets/js/a595dbd6.f976a4b9.js",
+          "hash": "509a2fe8ef86cb3c",
+          "publicPath": "/Physical-ai-text-book/assets/js/a595dbd6.f976a4b9.js"
+        }
+      ]
+    },
+    "354": {
+      "js": [
+        {
+          "file": "assets/js/runtime~main.aacfb11b.js",
+          "hash": "46aad58c6e591c85",
+          "publicPath": "/Physical-ai-text-book/assets/js/runtime~main.aacfb11b.js"
+        }
+      ]
+    },
+    "401": {
+      "js": [
+        {
+          "file": "assets/js/17896441.28f3b9ce.js",
+          "hash": "05728d0251f72daf",
+          "publicPath": "/Physical-ai-text-book/assets/js/17896441.28f3b9ce.js"
+        }
+      ]
+    },
+    "491": {
+      "js": [
+        {
+          "file": "assets/js/1f6e4c96.921d5ad0.js",
+          "hash": "898678f1ed748c87",
+          "publicPath": "/Physical-ai-text-book/assets/js/1f6e4c96.921d5ad0.js"
+        }
+      ]
+    },
+    "581": {
+      "js": [
+        {
+          "file": "assets/js/935f2afb.1f49d4aa.js",
+          "hash": "f3d2d3c68a4f9feb",
+          "publicPath": "/Physical-ai-text-book/assets/js/935f2afb.1f49d4aa.js"
+        }
+      ]
+    },
+    "604": {
+      "js": [
+        {
+          "file": "assets/js/8ef1a45e.32be8f63.js",
+          "hash": "aa096390a2311508",
+          "publicPath": "/Physical-ai-text-book/assets/js/8ef1a45e.32be8f63.js"
+        }
+      ]
+    },
+    "647": {
+      "js": [
+        {
+          "file": "assets/js/5e95c892.e198e34a.js",
+          "hash": "eac932bf3fa43c56",
+          "publicPath": "/Physical-ai-text-book/assets/js/5e95c892.e198e34a.js"
+        }
+      ]
+    },
+    "730": {
+      "js": [
+        {
+          "file": "assets/js/168b553e.9591b61c.js",
+          "hash": "c4602596cb0ce6de",
+          "publicPath": "/Physical-ai-text-book/assets/js/168b553e.9591b61c.js"
+        }
+      ]
+    },
+    "792": {
+      "js": [
+        {
+          "file": "assets/js/main.079b4907.js",
+          "hash": "6aad47a2d6398328",
+          "publicPath": "/Physical-ai-text-book/assets/js/main.079b4907.js"
+        }
+      ]
+    },
+    "797": {
+      "js": [
+        {
+          "file": "assets/js/b283f5b4.60d3b849.js",
+          "hash": "943ed1418cf17426",
+          "publicPath": "/Physical-ai-text-book/assets/js/b283f5b4.60d3b849.js"
+        }
+      ]
+    },
+    "802": {
+      "js": [
+        {
+          "file": "assets/js/1b5a0042.e2be5fc7.js",
+          "hash": "578181a9dd1de36f",
+          "publicPath": "/Physical-ai-text-book/assets/js/1b5a0042.e2be5fc7.js"
+        }
+      ]
+    },
+    "869": {
+      "css": [
+        {
+          "file": "assets/css/styles.0cada87a.css",
+          "hash": "36f98b9647545185",
+          "publicPath": "/Physical-ai-text-book/assets/css/styles.0cada87a.css"
+        }
+      ]
+    },
+    "883": {
+      "js": [
+        {
+          "file": "assets/js/a1a39184.f6b9e572.js",
+          "hash": "bc478c325ce9c6f7",
+          "publicPath": "/Physical-ai-text-book/assets/js/a1a39184.f6b9e572.js"
+        }
+      ]
+    },
+    "976": {
+      "js": [
+        {
+          "file": "assets/js/0e384e19.5dd76419.js",
+          "hash": "be79f76c2cf5278f",
+          "publicPath": "/Physical-ai-text-book/assets/js/0e384e19.5dd76419.js"
+        }
+      ]
+    }
+  }
+}

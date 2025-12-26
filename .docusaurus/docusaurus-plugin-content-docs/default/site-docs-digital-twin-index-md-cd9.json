@@ -1,0 +1,28 @@
+{
+  "id": "digital-twin/index",
+  "title": "Module 2 - The Digital Twin (Gazebo & Unity)",
+  "description": "Learn about digital twins for Physical AI with Gazebo and Unity simulation",
+  "source": "@site/docs/digital-twin/index.md",
+  "sourceDirName": "digital-twin",
+  "slug": "/digital-twin/",
+  "permalink": "/Physical-ai-text-book/docs/digital-twin/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/digital-twin/index.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 2 - The Digital Twin (Gazebo & Unity)",
+    "sidebar_label": "Introduction",
+    "description": "Learn about digital twins for Physical AI with Gazebo and Unity simulation"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Modeling the Humanoid with URDF",
+    "permalink": "/Physical-ai-text-book/docs/ros2/chapter-3-urdf-modeling"
+  },
+  "next": {
+    "title": "Digital Twins for Physical AI",
+    "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-1-digital-twins"
+  }
+}

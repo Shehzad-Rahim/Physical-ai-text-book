@@ -1,55 +1,65 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# AI- and Spec-Driven Technical Book with Embedded RAG Chatbot Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Specification-First Development
+Specification-first development with Spec-Kit Plus as the single source of truth. All development must begin with clear, detailed specifications that serve as the authoritative reference throughout the project lifecycle.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Technical Accuracy and Verifiability
+Technical accuracy and verifiability of all claims, with traceability to authoritative sources. All factual and technical claims must be verifiable through official documentation, standards, or reputable technical sources, with clear citations where applicable.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Pedagogical Clarity
+Pedagogical clarity in explanations for developers and technical learners. Content must be concise, instructional, and example-driven to ensure maximum comprehension for the target audience.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Reproducibility
+Reproducibility of all steps, commands, and configurations. Every process, setup instruction, and code example must be documented completely so that users can reproduce results without modification or additional information.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Production Readiness
+Production readiness for deployable book and chatbot solutions, not prototypes. All deliverables must be production-quality, with proper error handling, security considerations, and operational readiness built in from the start.
 
-### [PRINCIPLE_6_NAME]
+### VI. Integrated RAG Architecture
+Integrated RAG chatbot architecture with clear separation of concerns. The chatbot must be embedded directly within the published book, with well-defined components: OpenAI Agents/ChatKit SDKs, FastAPI backend, Neon Serverless Postgres for metadata and conversation state, and Qdrant Cloud for vector storage.
 
+## Additional Constraints and Standards
 
-[PRINCIPLE__DESCRIPTION]
+Technology stack requirements:
+- Site generator: Docusaurus for documentation
+- File format: all content files must be in `.md` or `.mdx`
+- Each chapter must clearly state learning objectives, include diagrams or structured explanations where helpful, contain runnable code snippets with explanations
+- Navigation must be auto-generated via Docusaurus sidebar configuration
+- Chatbot must answer questions using the book's content only, support answering questions based on user-selected text, and not hallucinate beyond indexed content
+- Clear explanation of indexing, embedding, retrieval, and inference pipeline must be provided
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+Deployment requirements:
+- Book must be deployed to GitHub Pages
+- All deployment steps must be automated and documented
+- Repository must be reproducible via clean clone and install
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Development Workflow and Quality Standards
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+Code quality requirements:
+- All factual and technical claims must be verifiable and, where applicable, cited
+- Source preference: official documentation, standards, and reputable technical sources
+- Writing style: concise, instructional, and example-driven
+- Code quality: idiomatic, secure, and runnable without modification
+- Specification compliance: all generated content must conform to Spec-Kit Plus outputs
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Quality gates:
+- All content must undergo technical review for accuracy
+- Code examples must be tested and verified as runnable
+- All claims must be supported by authoritative sources
+- Documentation must meet pedagogical standards for the target audience
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution serves as the authoritative guide for all project decisions. All development, documentation, and deployment activities must align with these principles. Deviations require explicit approval and documentation of rationale.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+Amendments to this constitution require:
+- Clear justification for the change
+- Review by project stakeholders
+- Updated documentation of all affected processes
+- Communication of changes to all team members
+
+All pull requests and code reviews must verify compliance with these principles. Any complexity introduced must be justified by clear benefits that align with the core principles.
+
+**Version**: 1.0.0 | **Ratified**: 2025-12-24 | **Last Amended**: 2025-12-24

@@ -1,0 +1,19 @@
+{
+  "id": "perception/index",
+  "title": "Module 3 - Perception for Physical AI",
+  "description": "Learn about robot perception systems for physical AI applications",
+  "source": "@site/docs/perception/index.md",
+  "sourceDirName": "perception",
+  "slug": "/perception/",
+  "permalink": "/Physical-ai-text-book/docs/perception/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/perception/index.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 3 - Perception for Physical AI",
+    "sidebar_label": "Perception for Physical AI",
+    "description": "Learn about robot perception systems for physical AI applications"
+  }
+}

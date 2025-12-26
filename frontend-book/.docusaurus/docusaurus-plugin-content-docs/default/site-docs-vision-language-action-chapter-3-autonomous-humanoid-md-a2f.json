@@ -1,0 +1,23 @@
+{
+  "id": "vision-language-action/chapter-3-autonomous-humanoid",
+  "title": "Autonomous Humanoid Control",
+  "description": "Learning Objectives",
+  "source": "@site/docs/vision-language-action/chapter-3-autonomous-humanoid.md",
+  "sourceDirName": "vision-language-action",
+  "slug": "/vision-language-action/chapter-3-autonomous-humanoid",
+  "permalink": "/Physical-ai-text-book/docs/vision-language-action/chapter-3-autonomous-humanoid",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/vision-language-action/chapter-3-autonomous-humanoid.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Autonomous Humanoid Control",
+    "sidebar_label": "Autonomous Humanoid Control"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Cognitive Planning in VLA Systems",
+    "permalink": "/Physical-ai-text-book/docs/vision-language-action/chapter-2-cognitive-planning"
+  }
+}

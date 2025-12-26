@@ -1,0 +1,24 @@
+{
+  "id": "ros2/index",
+  "title": "The Robotic Nervous System (ROS 2)",
+  "description": "Welcome to the ROS 2 module for AI engineers transitioning to robotics. This module will help you understand ROS 2 as the middleware \"nervous system\" for humanoid robots and enable communication between AI agents and physical robot controllers.",
+  "source": "@site/docs/ros2/index.md",
+  "sourceDirName": "ros2",
+  "slug": "/ros2/",
+  "permalink": "/Physical-ai-text-book/docs/ros2/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/ros2/index.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Introduction",
+    "permalink": "/Physical-ai-text-book/docs/intro"
+  },
+  "next": {
+    "title": "Introduction to ROS 2 for Physical AI",
+    "permalink": "/Physical-ai-text-book/docs/ros2/chapter-1-intro-ros2"
+  }
+}
