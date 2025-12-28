@@ -7,7 +7,7 @@ surface: agent
 model: claude-sonnet-4-5-20250929
 feature: 004-auto-sidebar
 branch: 002-homepage-animation
-user: Nimrahjawaid03
+user: Shehzad-Rahim
 command: /sp.phr
 labels: [plan, docusaurus, sidebar, auto-generation, documentation]
 links:
