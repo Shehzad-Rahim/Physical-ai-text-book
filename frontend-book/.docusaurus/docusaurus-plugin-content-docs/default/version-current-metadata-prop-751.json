@@ -12,7 +12,7 @@
       {
         "type": "link",
         "label": "Introduction",
-        "href": "/Physical-ai-text-book/ur/docs/intro",
+        "href": "/Physical-ai-text-book/docs/intro",
         "docId": "intro",
         "unlisted": false
       },
@@ -23,7 +23,7 @@
           {
             "type": "link",
             "label": "Introduction",
-            "href": "/Physical-ai-text-book/ur/docs/intro",
+            "href": "/Physical-ai-text-book/docs/intro",
             "docId": "intro",
             "unlisted": false
           },
@@ -36,33 +36,33 @@
               {
                 "type": "link",
                 "label": "Digital Twins for Physical AI",
-                "href": "/Physical-ai-text-book/ur/docs/digital-twin/chapter-1-digital-twins",
+                "href": "/Physical-ai-text-book/docs/digital-twin/chapter-1-digital-twins",
                 "docId": "digital-twin/chapter-1-digital-twins",
                 "unlisted": false
               },
               {
                 "type": "link",
                 "label": "Physics Simulation with Gazebo",
-                "href": "/Physical-ai-text-book/ur/docs/digital-twin/chapter-2-gazebo-sim",
+                "href": "/Physical-ai-text-book/docs/digital-twin/chapter-2-gazebo-sim",
                 "docId": "digital-twin/chapter-2-gazebo-sim",
                 "unlisted": false
               },
               {
                 "type": "link",
                 "label": "High-Fidelity Environments with Unity",
-                "href": "/Physical-ai-text-book/ur/docs/digital-twin/chapter-3-unity-env",
+                "href": "/Physical-ai-text-book/docs/digital-twin/chapter-3-unity-env",
                 "docId": "digital-twin/chapter-3-unity-env",
                 "unlisted": false
               },
               {
                 "type": "link",
                 "label": "Simulating Sensors (LiDAR, Depth Cameras, IMUs)",
-                "href": "/Physical-ai-text-book/ur/docs/digital-twin/chapter-4-sensor-sim",
+                "href": "/Physical-ai-text-book/docs/digital-twin/chapter-4-sensor-sim",
                 "docId": "digital-twin/chapter-4-sensor-sim",
                 "unlisted": false
               }
             ],
-            "href": "/Physical-ai-text-book/ur/docs/digital-twin/"
+            "href": "/Physical-ai-text-book/docs/digital-twin/"
           },
           {
             "type": "category",
@@ -73,26 +73,26 @@
               {
                 "type": "link",
                 "label": "Introduction to Robot Perception",
-                "href": "/Physical-ai-text-book/ur/docs/perception/chapter-1-intro-perception",
+                "href": "/Physical-ai-text-book/docs/perception/chapter-1-intro-perception",
                 "docId": "perception/chapter-1-intro-perception",
                 "unlisted": false
               },
               {
                 "type": "link",
                 "label": "Vision Systems: Cameras & Depth Sensing",
-                "href": "/Physical-ai-text-book/ur/docs/perception/chapter-2-vision-systems",
+                "href": "/Physical-ai-text-book/docs/perception/chapter-2-vision-systems",
                 "docId": "perception/chapter-2-vision-systems",
                 "unlisted": false
               },
               {
                 "type": "link",
                 "label": "Sensor Fusion for Embodied Intelligence",
-                "href": "/Physical-ai-text-book/ur/docs/perception/chapter-3-sensor-fusion",
+                "href": "/Physical-ai-text-book/docs/perception/chapter-3-sensor-fusion",
                 "docId": "perception/chapter-3-sensor-fusion",
                 "unlisted": false
               }
             ],
-            "href": "/Physical-ai-text-book/ur/docs/perception/"
+            "href": "/Physical-ai-text-book/docs/perception/"
           },
           {
             "type": "category",
@@ -103,26 +103,26 @@
               {
                 "type": "link",
                 "label": "Introduction to ROS 2 for Physical AI",
-                "href": "/Physical-ai-text-book/ur/docs/ros2/chapter-1-intro-ros2",
+                "href": "/Physical-ai-text-book/docs/ros2/chapter-1-intro-ros2",
                 "docId": "ros2/chapter-1-intro-ros2",
                 "unlisted": false
               },
               {
                 "type": "link",
                 "label": "ROS 2 Nodes and Python Agent Integration",
-                "href": "/Physical-ai-text-book/ur/docs/ros2/chapter-2-nodes-integration",
+                "href": "/Physical-ai-text-book/docs/ros2/chapter-2-nodes-integration",
                 "docId": "ros2/chapter-2-nodes-integration",
                 "unlisted": false
               },
               {
                 "type": "link",
                 "label": "Modeling the Humanoid with URDF",
-                "href": "/Physical-ai-text-book/ur/docs/ros2/chapter-3-urdf-modeling",
+                "href": "/Physical-ai-text-book/docs/ros2/chapter-3-urdf-modeling",
                 "docId": "ros2/chapter-3-urdf-modeling",
                 "unlisted": false
               }
             ],
-            "href": "/Physical-ai-text-book/ur/docs/ros2/"
+            "href": "/Physical-ai-text-book/docs/ros2/"
           },
           {
             "type": "category",
@@ -133,26 +133,26 @@
               {
                 "type": "link",
                 "label": "Voice-to-Action Systems",
-                "href": "/Physical-ai-text-book/ur/docs/vision-language-action/chapter-1-voice-to-action",
+                "href": "/Physical-ai-text-book/docs/vision-language-action/chapter-1-voice-to-action",
                 "docId": "vision-language-action/chapter-1-voice-to-action",
                 "unlisted": false
               },
               {
                 "type": "link",
                 "label": "Cognitive Planning in VLA Systems",
-                "href": "/Physical-ai-text-book/ur/docs/vision-language-action/chapter-2-cognitive-planning",
+                "href": "/Physical-ai-text-book/docs/vision-language-action/chapter-2-cognitive-planning",
                 "docId": "vision-language-action/chapter-2-cognitive-planning",
                 "unlisted": false
               },
               {
                 "type": "link",
                 "label": "Autonomous Humanoid Control",
-                "href": "/Physical-ai-text-book/ur/docs/vision-language-action/chapter-3-autonomous-humanoid",
+                "href": "/Physical-ai-text-book/docs/vision-language-action/chapter-3-autonomous-humanoid",
                 "docId": "vision-language-action/chapter-3-autonomous-humanoid",
                 "unlisted": false
               }
             ],
-            "href": "/Physical-ai-text-book/ur/docs/vision-language-action/"
+            "href": "/Physical-ai-text-book/docs/vision-language-action/"
           }
         ],
         "collapsed": true,

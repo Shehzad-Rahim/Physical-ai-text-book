@@ -40,6 +40,7 @@ const config = {
       ur: {
         label: 'اردو',
         direction: 'rtl',
+        htmlLang: 'ur',
       },
     },
   },

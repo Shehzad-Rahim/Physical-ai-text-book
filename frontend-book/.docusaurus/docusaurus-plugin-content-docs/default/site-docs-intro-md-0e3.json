@@ -5,7 +5,7 @@
   "source": "@site/docs/intro.md",
   "sourceDirName": ".",
   "slug": "/intro",
-  "permalink": "/Physical-ai-text-book/ur/docs/intro",
+  "permalink": "/Physical-ai-text-book/docs/intro",
   "draft": false,
   "unlisted": false,
   "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/intro.md",
@@ -18,6 +18,6 @@
   "sidebar": "tutorialSidebar",
   "next": {
     "title": "Introduction",
-    "permalink": "/Physical-ai-text-book/ur/docs/intro"
+    "permalink": "/Physical-ai-text-book/docs/intro"
   }
 }

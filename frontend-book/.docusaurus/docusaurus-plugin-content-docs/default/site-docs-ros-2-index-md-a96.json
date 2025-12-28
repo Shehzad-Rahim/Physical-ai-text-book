@@ -5,7 +5,7 @@
   "source": "@site/docs/ros2/index.md",
   "sourceDirName": "ros2",
   "slug": "/ros2/",
-  "permalink": "/Physical-ai-text-book/ur/docs/ros2/",
+  "permalink": "/Physical-ai-text-book/docs/ros2/",
   "draft": false,
   "unlisted": false,
   "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/ros2/index.md",
@@ -19,10 +19,10 @@
   "sidebar": "tutorialSidebar",
   "previous": {
     "title": "Sensor Fusion for Embodied Intelligence",
-    "permalink": "/Physical-ai-text-book/ur/docs/perception/chapter-3-sensor-fusion"
+    "permalink": "/Physical-ai-text-book/docs/perception/chapter-3-sensor-fusion"
   },
   "next": {
     "title": "Introduction to ROS 2 for Physical AI",
-    "permalink": "/Physical-ai-text-book/ur/docs/ros2/chapter-1-intro-ros2"
+    "permalink": "/Physical-ai-text-book/docs/ros2/chapter-1-intro-ros2"
   }
 }

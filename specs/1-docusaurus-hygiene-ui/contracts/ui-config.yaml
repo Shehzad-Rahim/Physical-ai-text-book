@@ -1,0 +1,74 @@
+# UI Configuration Contract
+
+## Purpose
+Defines the expected configuration and behavior of the Docusaurus UI elements for the documentation site.
+
+## Configuration Interface
+
+### .gitignore Configuration
+```
+{
+  "patterns": [
+    "node_modules/",
+    "build/",
+    ".docusaurus/",
+    ".cache/"
+  ]
+}
+```
+
+### Navbar Styling
+```
+{
+  "lightMode": {
+    "backgroundColor": "medium green",
+    "textColor": "white"
+  }
+}
+```
+
+### GitHub Link Configuration
+```
+{
+  "showIconOnly": true,
+  "iconType": "github",
+  "url": "https://github.com/Shehzad-Rahim/Physical-ai-text-book"
+}
+```
+
+### Language Selector Configuration
+```
+{
+  "position": "top-right",
+  "languages": ["EN", "اردو"],
+  "defaultLanguage": "EN"
+}
+```
+
+### Homepage Button Configuration
+```
+{
+  "backgroundColor": "medium green",
+  "textColor": "white",
+  "text": "Start Reading",
+  "destination": "/docs"
+}
+```
+
+### Sidebar Icon Configuration
+```
+{
+  "lightMode": {
+    "iconColor": "medium green"
+  }
+}
+```
+
+### Expected Behavior
+1. Git status must not show ignored files/directories
+2. Navbar must display with specified colors in light mode only
+3. GitHub link must show icon instead of text
+4. Language selector must be positioned at top-right
+5. Homepage button must have specified styling and navigate to /docs
+6. Sidebar icons must display with specified color in light mode
+7. Dark mode functionality must remain unchanged

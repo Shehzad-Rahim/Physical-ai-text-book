@@ -8,7 +8,7 @@ export default {
   "tagline": "A Comprehensive Guide to AI and Robotics Integration",
   "favicon": "img/favicon.ico",
   "url": "https://your-username.github.io",
-  "baseUrl": "/Physical-ai-text-book/ur/",
+  "baseUrl": "/Physical-ai-text-book/",
   "organizationName": "your-username",
   "projectName": "Physical-ai-text-book",
   "onBrokenLinks": "throw",
@@ -26,7 +26,8 @@ export default {
       },
       "ur": {
         "label": "اردو",
-        "direction": "rtl"
+        "direction": "rtl",
+        "htmlLang": "ur"
       }
     },
     "path": "i18n"
@@ -71,9 +72,9 @@ export default {
           "dropdownItemsAfter": []
         },
         {
-          "href": "https://github.com/your-username/your-repo",
+          "href": "https://github.com/Shehzad-Rahim/Physical-ai-text-book",
           "position": "right",
-          "className": "header-github-link",
+          "className": "header-github-link header-icon-link",
           "aria-label": "GitHub repository"
         }
       ],

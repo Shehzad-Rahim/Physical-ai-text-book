@@ -31,7 +31,17 @@ const config = {
   // may want to replace "en" with "zh-Hans".
   i18n: {
     defaultLocale: 'en',
-    locales: ['en'],
+    locales: ['en', 'ur'],
+    localeConfigs: {
+      en: {
+        label: 'EN',
+        direction: 'ltr',
+      },
+      ur: {
+        label: 'اردو',
+        direction: 'rtl',
+      },
+    },
   },
 
   presets: [
@@ -79,9 +89,14 @@ const config = {
             label: 'Documentation',
           },
           {
-            href: 'https://github.com/your-username/your-repo',
-            label: 'GitHub',
+            type: 'localeDropdown',
             position: 'right',
+          },
+          {
+            href: 'https://github.com/Shehzad-Rahim/Physical-ai-text-book',
+            position: 'right',
+            className: 'header-github-link header-icon-link',
+            'aria-label': 'GitHub repository',
           },
         ],
       },
