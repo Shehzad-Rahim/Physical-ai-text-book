@@ -1,17 +1,25 @@
 {
   "defaultLocale": "en",
   "locales": [
-    "en"
+    "en",
+    "ur"
   ],
   "path": "i18n",
-  "currentLocale": "en",
+  "currentLocale": "ur",
   "localeConfigs": {
     "en": {
-      "label": "English",
+      "label": "EN",
       "direction": "ltr",
       "htmlLang": "en",
       "calendar": "gregory",
       "path": "en"
+    },
+    "ur": {
+      "label": "اردو",
+      "direction": "rtl",
+      "htmlLang": "ur",
+      "calendar": "gregory",
+      "path": "ur"
     }
   }
 }

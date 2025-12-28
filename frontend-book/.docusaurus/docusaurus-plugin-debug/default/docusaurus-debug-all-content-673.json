@@ -35,6 +35,15 @@
               "frontMatter": {
                 "title": "Digital Twins for Physical AI",
                 "description": "Understanding digital twin concepts and their application to Physical AI and robotics"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "The Digital Twin (Gazebo & Unity)",
+                "permalink": "/Physical-ai-text-book/docs/digital-twin/"
+              },
+              "next": {
+                "title": "Physics Simulation with Gazebo",
+                "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-2-gazebo-sim"
               }
             },
             {
@@ -53,6 +62,15 @@
               "frontMatter": {
                 "title": "Physics Simulation with Gazebo",
                 "description": "Creating realistic physics simulations using Gazebo for robotics development"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Digital Twins for Physical AI",
+                "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-1-digital-twins"
+              },
+              "next": {
+                "title": "High-Fidelity Environments with Unity",
+                "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-3-unity-env"
               }
             },
             {
@@ -71,6 +89,15 @@
               "frontMatter": {
                 "title": "High-Fidelity Environments with Unity",
                 "description": "Creating photorealistic simulation environments using Unity for robotics perception"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Physics Simulation with Gazebo",
+                "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-2-gazebo-sim"
+              },
+              "next": {
+                "title": "Simulating Sensors (LiDAR, Depth Cameras, IMUs)",
+                "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-4-sensor-sim"
               }
             },
             {
@@ -89,6 +116,15 @@
               "frontMatter": {
                 "title": "Simulating Sensors (LiDAR, Depth Cameras, IMUs)",
                 "description": "Creating realistic sensor simulations for robotics perception and navigation"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "High-Fidelity Environments with Unity",
+                "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-3-unity-env"
+              },
+              "next": {
+                "title": "Perception for Physical AI",
+                "permalink": "/Physical-ai-text-book/docs/perception/"
               }
             },
             {
@@ -108,6 +144,15 @@
                 "title": "Module 2 - The Digital Twin (Gazebo & Unity)",
                 "sidebar_label": "The Digital Twin (Gazebo & Unity)",
                 "description": "Learn about digital twins for Physical AI with Gazebo and Unity simulation"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Introduction",
+                "permalink": "/Physical-ai-text-book/docs/intro"
+              },
+              "next": {
+                "title": "Digital Twins for Physical AI",
+                "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-1-digital-twins"
               }
             },
             {
@@ -129,8 +174,8 @@
               },
               "sidebar": "tutorialSidebar",
               "next": {
-                "title": "Vision-Language-Action (VLA)",
-                "permalink": "/Physical-ai-text-book/docs/vision-language-action/"
+                "title": "Introduction",
+                "permalink": "/Physical-ai-text-book/docs/intro"
               }
             },
             {
@@ -150,6 +195,15 @@
                 "title": "Chapter 1 - Introduction to Robot Perception",
                 "sidebar_label": "Introduction to Robot Perception",
                 "description": "Learn fundamental concepts of robot perception for physical AI applications"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Perception for Physical AI",
+                "permalink": "/Physical-ai-text-book/docs/perception/"
+              },
+              "next": {
+                "title": "chapter-2-vision-systems",
+                "permalink": "/Physical-ai-text-book/docs/perception/chapter-2-vision-systems"
               }
             },
             {
@@ -165,7 +219,16 @@
               "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/perception/chapter-2-vision-systems.md",
               "tags": [],
               "version": "current",
-              "frontMatter": {}
+              "frontMatter": {},
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Introduction to Robot Perception",
+                "permalink": "/Physical-ai-text-book/docs/perception/chapter-1-intro-perception"
+              },
+              "next": {
+                "title": "Sensor Fusion for Embodied Intelligence",
+                "permalink": "/Physical-ai-text-book/docs/perception/chapter-3-sensor-fusion"
+              }
             },
             {
               "id": "perception/chapter-3-sensor-fusion",
@@ -184,6 +247,15 @@
                 "title": "Chapter 3 - Sensor Fusion for Embodied Intelligence",
                 "sidebar_label": "Sensor Fusion for Embodied Intelligence",
                 "description": "Learn to combine multiple sensor inputs for robust perception in robotics"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "chapter-2-vision-systems",
+                "permalink": "/Physical-ai-text-book/docs/perception/chapter-2-vision-systems"
+              },
+              "next": {
+                "title": "The Robotic Nervous System (ROS 2)",
+                "permalink": "/Physical-ai-text-book/docs/ros2/"
               }
             },
             {
@@ -203,6 +275,15 @@
                 "title": "Module 3 - Perception for Physical AI",
                 "sidebar_label": "Perception for Physical AI",
                 "description": "Learn about robot perception systems for physical AI applications"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Simulating Sensors (LiDAR, Depth Cameras, IMUs)",
+                "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-4-sensor-sim"
+              },
+              "next": {
+                "title": "Introduction to Robot Perception",
+                "permalink": "/Physical-ai-text-book/docs/perception/chapter-1-intro-perception"
               }
             },
             {
@@ -221,6 +302,15 @@
               "frontMatter": {
                 "title": "Introduction to ROS 2 for Physical AI",
                 "description": "Understanding ROS 2 as the middleware nervous system for humanoid robots and how it enables embodied intelligence"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "The Robotic Nervous System (ROS 2)",
+                "permalink": "/Physical-ai-text-book/docs/ros2/"
+              },
+              "next": {
+                "title": "ROS 2 Nodes and Python Agent Integration",
+                "permalink": "/Physical-ai-text-book/docs/ros2/chapter-2-nodes-integration"
               }
             },
             {
@@ -239,6 +329,15 @@
               "frontMatter": {
                 "title": "ROS 2 Nodes and Python Agent Integration",
                 "description": "Creating and running ROS 2 nodes using rclpy, connecting Python AI agents to robot controllers"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Introduction to ROS 2 for Physical AI",
+                "permalink": "/Physical-ai-text-book/docs/ros2/chapter-1-intro-ros2"
+              },
+              "next": {
+                "title": "Modeling the Humanoid with URDF",
+                "permalink": "/Physical-ai-text-book/docs/ros2/chapter-3-urdf-modeling"
               }
             },
             {
@@ -257,6 +356,15 @@
               "frontMatter": {
                 "title": "Modeling the Humanoid with URDF",
                 "description": "Understanding and creating URDF models for humanoid robots, including links, joints, and validation"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "ROS 2 Nodes and Python Agent Integration",
+                "permalink": "/Physical-ai-text-book/docs/ros2/chapter-2-nodes-integration"
+              },
+              "next": {
+                "title": "Vision-Language-Action (VLA)",
+                "permalink": "/Physical-ai-text-book/docs/vision-language-action/"
               }
             },
             {
@@ -276,6 +384,15 @@
                 "title": "Module 1 - The Robotic Nervous System (ROS 2)",
                 "sidebar_label": "The Robotic Nervous System (ROS 2)",
                 "description": "Learn about ROS 2 as the middleware \"nervous system\" for humanoid robots"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Sensor Fusion for Embodied Intelligence",
+                "permalink": "/Physical-ai-text-book/docs/perception/chapter-3-sensor-fusion"
+              },
+              "next": {
+                "title": "Introduction to ROS 2 for Physical AI",
+                "permalink": "/Physical-ai-text-book/docs/ros2/chapter-1-intro-ros2"
               }
             },
             {
@@ -374,8 +491,8 @@
               },
               "sidebar": "tutorialSidebar",
               "previous": {
-                "title": "Introduction",
-                "permalink": "/Physical-ai-text-book/docs/intro"
+                "title": "Modeling the Humanoid with URDF",
+                "permalink": "/Physical-ai-text-book/docs/ros2/chapter-3-urdf-modeling"
               },
               "next": {
                 "title": "Voice-to-Action Systems",
@@ -392,23 +509,116 @@
               },
               {
                 "type": "category",
-                "label": "Vision-Language-Action (VLA)",
+                "label": "Modules",
                 "items": [
                   {
                     "type": "doc",
-                    "id": "vision-language-action/index"
+                    "id": "intro"
                   },
                   {
-                    "type": "doc",
-                    "id": "vision-language-action/chapter-1-voice-to-action"
+                    "type": "category",
+                    "label": "The Digital Twin (Gazebo & Unity)",
+                    "collapsible": true,
+                    "collapsed": true,
+                    "items": [
+                      {
+                        "type": "doc",
+                        "id": "digital-twin/chapter-1-digital-twins"
+                      },
+                      {
+                        "type": "doc",
+                        "id": "digital-twin/chapter-2-gazebo-sim"
+                      },
+                      {
+                        "type": "doc",
+                        "id": "digital-twin/chapter-3-unity-env"
+                      },
+                      {
+                        "type": "doc",
+                        "id": "digital-twin/chapter-4-sensor-sim"
+                      }
+                    ],
+                    "link": {
+                      "type": "doc",
+                      "id": "digital-twin/index"
+                    }
                   },
                   {
-                    "type": "doc",
-                    "id": "vision-language-action/chapter-2-cognitive-planning"
+                    "type": "category",
+                    "label": "Perception for Physical AI",
+                    "collapsible": true,
+                    "collapsed": true,
+                    "items": [
+                      {
+                        "type": "doc",
+                        "id": "perception/chapter-1-intro-perception",
+                        "label": "Introduction to Robot Perception"
+                      },
+                      {
+                        "type": "doc",
+                        "id": "perception/chapter-2-vision-systems"
+                      },
+                      {
+                        "type": "doc",
+                        "id": "perception/chapter-3-sensor-fusion",
+                        "label": "Sensor Fusion for Embodied Intelligence"
+                      }
+                    ],
+                    "link": {
+                      "type": "doc",
+                      "id": "perception/index"
+                    }
                   },
                   {
-                    "type": "doc",
-                    "id": "vision-language-action/chapter-3-autonomous-humanoid"
+                    "type": "category",
+                    "label": "The Robotic Nervous System (ROS 2)",
+                    "collapsible": true,
+                    "collapsed": true,
+                    "items": [
+                      {
+                        "type": "doc",
+                        "id": "ros2/chapter-1-intro-ros2"
+                      },
+                      {
+                        "type": "doc",
+                        "id": "ros2/chapter-2-nodes-integration"
+                      },
+                      {
+                        "type": "doc",
+                        "id": "ros2/chapter-3-urdf-modeling"
+                      }
+                    ],
+                    "link": {
+                      "type": "doc",
+                      "id": "ros2/index"
+                    }
+                  },
+                  {
+                    "type": "category",
+                    "label": "Vision-Language-Action (VLA)",
+                    "collapsible": true,
+                    "collapsed": true,
+                    "items": [
+                      {
+                        "type": "doc",
+                        "id": "vision-language-action/chapter-1-voice-to-action",
+                        "label": "Voice-to-Action Systems"
+                      },
+                      {
+                        "type": "doc",
+                        "id": "vision-language-action/chapter-2-cognitive-planning",
+                        "label": "Cognitive Planning in VLA Systems"
+                      },
+                      {
+                        "type": "doc",
+                        "id": "vision-language-action/chapter-3-autonomous-humanoid",
+                        "label": "Autonomous Humanoid Control"
+                      }
+                    ],
+                    "link": {
+                      "type": "doc",
+                      "id": "vision-language-action/index"
+                    }
                   }
                 ],
                 "collapsed": true,

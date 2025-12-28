@@ -8,7 +8,7 @@ export default {
   "tagline": "A Comprehensive Guide to AI and Robotics Integration",
   "favicon": "img/favicon.ico",
   "url": "https://your-username.github.io",
-  "baseUrl": "/Physical-ai-text-book/",
+  "baseUrl": "/Physical-ai-text-book/ur/",
   "organizationName": "your-username",
   "projectName": "Physical-ai-text-book",
   "onBrokenLinks": "throw",
@@ -16,10 +16,20 @@ export default {
   "i18n": {
     "defaultLocale": "en",
     "locales": [
-      "en"
+      "en",
+      "ur"
     ],
-    "path": "i18n",
-    "localeConfigs": {}
+    "localeConfigs": {
+      "en": {
+        "label": "EN",
+        "direction": "ltr"
+      },
+      "ur": {
+        "label": "اردو",
+        "direction": "rtl"
+      }
+    },
+    "path": "i18n"
   },
   "presets": [
     [
@@ -55,9 +65,16 @@ export default {
           "label": "Documentation"
         },
         {
+          "type": "localeDropdown",
+          "position": "right",
+          "dropdownItemsBefore": [],
+          "dropdownItemsAfter": []
+        },
+        {
           "href": "https://github.com/your-username/your-repo",
-          "label": "GitHub",
-          "position": "right"
+          "position": "right",
+          "className": "header-github-link",
+          "aria-label": "GitHub repository"
         }
       ],
       "hideOnScroll": false

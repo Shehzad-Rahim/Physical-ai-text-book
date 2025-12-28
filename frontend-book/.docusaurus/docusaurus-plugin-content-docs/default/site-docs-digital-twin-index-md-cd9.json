@@ -5,7 +5,7 @@
   "source": "@site/docs/digital-twin/index.md",
   "sourceDirName": "digital-twin",
   "slug": "/digital-twin/",
-  "permalink": "/Physical-ai-text-book/docs/digital-twin/",
+  "permalink": "/Physical-ai-text-book/ur/docs/digital-twin/",
   "draft": false,
   "unlisted": false,
   "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/digital-twin/index.md",
@@ -15,5 +15,14 @@
     "title": "Module 2 - The Digital Twin (Gazebo & Unity)",
     "sidebar_label": "The Digital Twin (Gazebo & Unity)",
     "description": "Learn about digital twins for Physical AI with Gazebo and Unity simulation"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Introduction",
+    "permalink": "/Physical-ai-text-book/ur/docs/intro"
+  },
+  "next": {
+    "title": "Digital Twins for Physical AI",
+    "permalink": "/Physical-ai-text-book/ur/docs/digital-twin/chapter-1-digital-twins"
   }
 }

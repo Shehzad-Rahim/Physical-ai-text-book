@@ -5,7 +5,7 @@
   "source": "@site/docs/intro.md",
   "sourceDirName": ".",
   "slug": "/intro",
-  "permalink": "/Physical-ai-text-book/docs/intro",
+  "permalink": "/Physical-ai-text-book/ur/docs/intro",
   "draft": false,
   "unlisted": false,
   "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/intro.md",
@@ -17,7 +17,7 @@
   },
   "sidebar": "tutorialSidebar",
   "next": {
-    "title": "Vision-Language-Action (VLA)",
-    "permalink": "/Physical-ai-text-book/docs/vision-language-action/"
+    "title": "Introduction",
+    "permalink": "/Physical-ai-text-book/ur/docs/intro"
   }
 }

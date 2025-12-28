@@ -1,7 +1,7 @@
 ---
-title: Chapter 2 - Vision Systems: Cameras & Depth Sensing
-sidebar_label: Vision Systems: Cameras & Depth Sensing
-description: Master camera-based perception and depth sensing technologies for robotics
+title: "Chapter 2 - Vision Systems: Cameras & Depth Sensing"
+sidebar_label: "Vision Systems: Cameras & Depth Sensing"
+description: "Master camera-based perception and depth sensing technologies for robotics"
 ---
 
 # Chapter 2: Vision Systems: Cameras & Depth Sensing
@@ -36,7 +36,7 @@ Where:
 
 Real cameras deviate from the ideal pinhole model due to lens distortion. Two main types are:
 - **Radial distortion**: Caused by the curved lens surfaces
-- **Tangential distortion: Caused by misalignment of lens elements
+- **Tangential distortion**: Caused by misalignment of lens elements
 
 ## Camera Calibration
 

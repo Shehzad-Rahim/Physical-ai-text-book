@@ -1,15 +1,28 @@
 {
   "id": "perception/chapter-2-vision-systems",
-  "title": "chapter-2-vision-systems",
-  "description": "---",
+  "title": "Chapter 2 - Vision Systems: Cameras & Depth Sensing",
+  "description": "Master camera-based perception and depth sensing technologies for robotics",
   "source": "@site/docs/perception/chapter-2-vision-systems.md",
   "sourceDirName": "perception",
   "slug": "/perception/chapter-2-vision-systems",
-  "permalink": "/Physical-ai-text-book/docs/perception/chapter-2-vision-systems",
+  "permalink": "/Physical-ai-text-book/ur/docs/perception/chapter-2-vision-systems",
   "draft": false,
   "unlisted": false,
   "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/perception/chapter-2-vision-systems.md",
   "tags": [],
   "version": "current",
-  "frontMatter": {}
+  "frontMatter": {
+    "title": "Chapter 2 - Vision Systems: Cameras & Depth Sensing",
+    "sidebar_label": "Vision Systems: Cameras & Depth Sensing",
+    "description": "Master camera-based perception and depth sensing technologies for robotics"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Introduction to Robot Perception",
+    "permalink": "/Physical-ai-text-book/ur/docs/perception/chapter-1-intro-perception"
+  },
+  "next": {
+    "title": "Sensor Fusion for Embodied Intelligence",
+    "permalink": "/Physical-ai-text-book/ur/docs/perception/chapter-3-sensor-fusion"
+  }
 }
