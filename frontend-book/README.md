@@ -48,3 +48,8 @@ This project follows the Specification-Driven Development (SDD) methodology. All
 ## License
 
 This project is licensed under the terms specified in the repository.
+
+## Commit History compromised
+
+I am Really sorry for some mistakes I did not focus before initiliazing and committing the project, History is compromised with misconfiguration,
+I helped a classmate before hackathon and logged in her account to my github but i forgot to remove her accont before initializing this project so commit history got compromised with her account 
