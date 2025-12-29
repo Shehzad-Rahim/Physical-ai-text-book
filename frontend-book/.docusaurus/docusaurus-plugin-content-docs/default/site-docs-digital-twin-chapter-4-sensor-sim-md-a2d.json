@@ -5,10 +5,10 @@
   "source": "@site/docs/digital-twin/chapter-4-sensor-sim.md",
   "sourceDirName": "digital-twin",
   "slug": "/digital-twin/chapter-4-sensor-sim",
-  "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-4-sensor-sim",
+  "permalink": "/ur/docs/digital-twin/chapter-4-sensor-sim",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/digital-twin/chapter-4-sensor-sim.md",
+  "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs/digital-twin/chapter-4-sensor-sim.md",
   "tags": [],
   "version": "current",
   "frontMatter": {
@@ -18,10 +18,10 @@
   "sidebar": "tutorialSidebar",
   "previous": {
     "title": "High-Fidelity Environments with Unity",
-    "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-3-unity-env"
+    "permalink": "/ur/docs/digital-twin/chapter-3-unity-env"
   },
   "next": {
     "title": "Perception for Physical AI",
-    "permalink": "/Physical-ai-text-book/docs/perception/"
+    "permalink": "/ur/docs/perception/"
   }
 }

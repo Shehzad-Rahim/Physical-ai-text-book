@@ -5,10 +5,10 @@
   "source": "@site/docs/digital-twin/index.md",
   "sourceDirName": "digital-twin",
   "slug": "/digital-twin/",
-  "permalink": "/Physical-ai-text-book/docs/digital-twin/",
+  "permalink": "/ur/docs/digital-twin/",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/digital-twin/index.md",
+  "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs/digital-twin/index.md",
   "tags": [],
   "version": "current",
   "frontMatter": {
@@ -19,10 +19,10 @@
   "sidebar": "tutorialSidebar",
   "previous": {
     "title": "Introduction",
-    "permalink": "/Physical-ai-text-book/docs/intro"
+    "permalink": "/ur/docs/intro"
   },
   "next": {
     "title": "Digital Twins for Physical AI",
-    "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-1-digital-twins"
+    "permalink": "/ur/docs/digital-twin/chapter-1-digital-twins"
   }
 }

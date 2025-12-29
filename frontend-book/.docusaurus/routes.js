@@ -3,157 +3,122 @@ import ComponentCreator from '@docusaurus/ComponentCreator';
 
 export default [
   {
-    path: '/Physical-ai-text-book/__docusaurus/debug',
-    component: ComponentCreator('/Physical-ai-text-book/__docusaurus/debug', '72e'),
-    exact: true
-  },
-  {
-    path: '/Physical-ai-text-book/__docusaurus/debug/config',
-    component: ComponentCreator('/Physical-ai-text-book/__docusaurus/debug/config', '32b'),
-    exact: true
-  },
-  {
-    path: '/Physical-ai-text-book/__docusaurus/debug/content',
-    component: ComponentCreator('/Physical-ai-text-book/__docusaurus/debug/content', '692'),
-    exact: true
-  },
-  {
-    path: '/Physical-ai-text-book/__docusaurus/debug/globalData',
-    component: ComponentCreator('/Physical-ai-text-book/__docusaurus/debug/globalData', 'fdc'),
-    exact: true
-  },
-  {
-    path: '/Physical-ai-text-book/__docusaurus/debug/metadata',
-    component: ComponentCreator('/Physical-ai-text-book/__docusaurus/debug/metadata', '71f'),
-    exact: true
-  },
-  {
-    path: '/Physical-ai-text-book/__docusaurus/debug/registry',
-    component: ComponentCreator('/Physical-ai-text-book/__docusaurus/debug/registry', 'c3e'),
-    exact: true
-  },
-  {
-    path: '/Physical-ai-text-book/__docusaurus/debug/routes',
-    component: ComponentCreator('/Physical-ai-text-book/__docusaurus/debug/routes', '2a8'),
-    exact: true
-  },
-  {
-    path: '/Physical-ai-text-book/docs',
-    component: ComponentCreator('/Physical-ai-text-book/docs', 'fb7'),
+    path: '/ur/docs',
+    component: ComponentCreator('/ur/docs', '083'),
     routes: [
       {
-        path: '/Physical-ai-text-book/docs',
-        component: ComponentCreator('/Physical-ai-text-book/docs', '949'),
+        path: '/ur/docs',
+        component: ComponentCreator('/ur/docs', '92e'),
         routes: [
           {
-            path: '/Physical-ai-text-book/docs',
-            component: ComponentCreator('/Physical-ai-text-book/docs', 'fab'),
+            path: '/ur/docs',
+            component: ComponentCreator('/ur/docs', '830'),
             routes: [
               {
-                path: '/Physical-ai-text-book/docs/digital-twin/',
-                component: ComponentCreator('/Physical-ai-text-book/docs/digital-twin/', '583'),
+                path: '/ur/docs/digital-twin/',
+                component: ComponentCreator('/ur/docs/digital-twin/', 'fdb'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/Physical-ai-text-book/docs/digital-twin/chapter-1-digital-twins',
-                component: ComponentCreator('/Physical-ai-text-book/docs/digital-twin/chapter-1-digital-twins', '187'),
+                path: '/ur/docs/digital-twin/chapter-1-digital-twins',
+                component: ComponentCreator('/ur/docs/digital-twin/chapter-1-digital-twins', '011'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/Physical-ai-text-book/docs/digital-twin/chapter-2-gazebo-sim',
-                component: ComponentCreator('/Physical-ai-text-book/docs/digital-twin/chapter-2-gazebo-sim', '9e5'),
+                path: '/ur/docs/digital-twin/chapter-2-gazebo-sim',
+                component: ComponentCreator('/ur/docs/digital-twin/chapter-2-gazebo-sim', 'b2c'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/Physical-ai-text-book/docs/digital-twin/chapter-3-unity-env',
-                component: ComponentCreator('/Physical-ai-text-book/docs/digital-twin/chapter-3-unity-env', 'b8b'),
+                path: '/ur/docs/digital-twin/chapter-3-unity-env',
+                component: ComponentCreator('/ur/docs/digital-twin/chapter-3-unity-env', '81c'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/Physical-ai-text-book/docs/digital-twin/chapter-4-sensor-sim',
-                component: ComponentCreator('/Physical-ai-text-book/docs/digital-twin/chapter-4-sensor-sim', '3a6'),
+                path: '/ur/docs/digital-twin/chapter-4-sensor-sim',
+                component: ComponentCreator('/ur/docs/digital-twin/chapter-4-sensor-sim', '5fb'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/Physical-ai-text-book/docs/intro',
-                component: ComponentCreator('/Physical-ai-text-book/docs/intro', 'e42'),
+                path: '/ur/docs/intro',
+                component: ComponentCreator('/ur/docs/intro', '7af'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/Physical-ai-text-book/docs/perception/',
-                component: ComponentCreator('/Physical-ai-text-book/docs/perception/', '77b'),
+                path: '/ur/docs/perception/',
+                component: ComponentCreator('/ur/docs/perception/', '5c0'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/Physical-ai-text-book/docs/perception/chapter-1-intro-perception',
-                component: ComponentCreator('/Physical-ai-text-book/docs/perception/chapter-1-intro-perception', 'ba5'),
+                path: '/ur/docs/perception/chapter-1-intro-perception',
+                component: ComponentCreator('/ur/docs/perception/chapter-1-intro-perception', '477'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/Physical-ai-text-book/docs/perception/chapter-2-vision-systems',
-                component: ComponentCreator('/Physical-ai-text-book/docs/perception/chapter-2-vision-systems', 'c99'),
+                path: '/ur/docs/perception/chapter-2-vision-systems',
+                component: ComponentCreator('/ur/docs/perception/chapter-2-vision-systems', '4b7'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/Physical-ai-text-book/docs/perception/chapter-3-sensor-fusion',
-                component: ComponentCreator('/Physical-ai-text-book/docs/perception/chapter-3-sensor-fusion', 'bf6'),
+                path: '/ur/docs/perception/chapter-3-sensor-fusion',
+                component: ComponentCreator('/ur/docs/perception/chapter-3-sensor-fusion', 'cd1'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/Physical-ai-text-book/docs/ros2/',
-                component: ComponentCreator('/Physical-ai-text-book/docs/ros2/', '27f'),
+                path: '/ur/docs/ros2/',
+                component: ComponentCreator('/ur/docs/ros2/', '64a'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/Physical-ai-text-book/docs/ros2/chapter-1-intro-ros2',
-                component: ComponentCreator('/Physical-ai-text-book/docs/ros2/chapter-1-intro-ros2', '74d'),
+                path: '/ur/docs/ros2/chapter-1-intro-ros2',
+                component: ComponentCreator('/ur/docs/ros2/chapter-1-intro-ros2', '5eb'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/Physical-ai-text-book/docs/ros2/chapter-2-nodes-integration',
-                component: ComponentCreator('/Physical-ai-text-book/docs/ros2/chapter-2-nodes-integration', 'f01'),
+                path: '/ur/docs/ros2/chapter-2-nodes-integration',
+                component: ComponentCreator('/ur/docs/ros2/chapter-2-nodes-integration', 'f9d'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/Physical-ai-text-book/docs/ros2/chapter-3-urdf-modeling',
-                component: ComponentCreator('/Physical-ai-text-book/docs/ros2/chapter-3-urdf-modeling', '85d'),
+                path: '/ur/docs/ros2/chapter-3-urdf-modeling',
+                component: ComponentCreator('/ur/docs/ros2/chapter-3-urdf-modeling', 'cf2'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/Physical-ai-text-book/docs/vision-language-action/',
-                component: ComponentCreator('/Physical-ai-text-book/docs/vision-language-action/', '92c'),
+                path: '/ur/docs/vision-language-action/',
+                component: ComponentCreator('/ur/docs/vision-language-action/', '094'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/Physical-ai-text-book/docs/vision-language-action/chapter-1-voice-to-action',
-                component: ComponentCreator('/Physical-ai-text-book/docs/vision-language-action/chapter-1-voice-to-action', '378'),
+                path: '/ur/docs/vision-language-action/chapter-1-voice-to-action',
+                component: ComponentCreator('/ur/docs/vision-language-action/chapter-1-voice-to-action', '4d9'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/Physical-ai-text-book/docs/vision-language-action/chapter-2-cognitive-planning',
-                component: ComponentCreator('/Physical-ai-text-book/docs/vision-language-action/chapter-2-cognitive-planning', '90c'),
+                path: '/ur/docs/vision-language-action/chapter-2-cognitive-planning',
+                component: ComponentCreator('/ur/docs/vision-language-action/chapter-2-cognitive-planning', 'b85'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/Physical-ai-text-book/docs/vision-language-action/chapter-3-autonomous-humanoid',
-                component: ComponentCreator('/Physical-ai-text-book/docs/vision-language-action/chapter-3-autonomous-humanoid', '900'),
+                path: '/ur/docs/vision-language-action/chapter-3-autonomous-humanoid',
+                component: ComponentCreator('/ur/docs/vision-language-action/chapter-3-autonomous-humanoid', '6ec'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               }
@@ -164,8 +129,8 @@ export default [
     ]
   },
   {
-    path: '/Physical-ai-text-book/',
-    component: ComponentCreator('/Physical-ai-text-book/', '2e2'),
+    path: '/ur/',
+    component: ComponentCreator('/ur/', '3f1'),
     exact: true
   },
   {

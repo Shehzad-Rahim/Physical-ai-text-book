@@ -13,14 +13,14 @@ const config = {
   favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
-  url: 'https://your-username.github.io', // Replace with your GitHub Pages URL
+  url: 'https://shehzad-rahim.github.io', // Replace with your GitHub Pages URL
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub Pages, this is usually '/<project-name>/'
-  baseUrl: '/Physical-ai-text-book/',
+  baseUrl: '/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub Pages, you don't need these.
-  organizationName: 'your-username', // Usually your GitHub org/user name.
+  organizationName: 'Shehzad-Rahim', // Usually your GitHub org/user name.
   projectName: 'Physical-ai-text-book', // Usually your repo name.
 
   onBrokenLinks: 'throw',
@@ -55,14 +55,14 @@ const config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/your-username/your-repo/edit/main/',
+            'https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/',
         },
         blog: {
           showReadingTime: true,
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/your-username/your-repo/edit/main/',
+            'https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/',
         },
         theme: {
           customCss: './src/css/custom.css',

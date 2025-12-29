@@ -2,6 +2,10 @@
 
 A comprehensive guide to integrating AI and robotics systems, with a focus on humanoid robots and embodied intelligence.
 
+> **Note**: Early commits in this repository had incorrect author information due to local authentication configuration issues. These have been corrected for future commits.
+
+> **Test**: This line was added to verify git configuration is working properly.
+
 ## About
 
 This repository contains the source for the Physical AI Textbook, a documentation project that explores the intersection of artificial intelligence and robotics. The book is built using Docusaurus and focuses on practical implementation of AI systems on robotic platforms.
