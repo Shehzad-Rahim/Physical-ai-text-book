@@ -5,10 +5,10 @@
   "source": "@site/docs/vision-language-action/index.md",
   "sourceDirName": "vision-language-action",
   "slug": "/vision-language-action/",
-  "permalink": "/Physical-ai-text-book/docs/vision-language-action/",
+  "permalink": "/ur/docs/vision-language-action/",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/vision-language-action/index.md",
+  "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs/vision-language-action/index.md",
   "tags": [],
   "version": "current",
   "frontMatter": {
@@ -18,10 +18,10 @@
   "sidebar": "tutorialSidebar",
   "previous": {
     "title": "Modeling the Humanoid with URDF",
-    "permalink": "/Physical-ai-text-book/docs/ros2/chapter-3-urdf-modeling"
+    "permalink": "/ur/docs/ros2/chapter-3-urdf-modeling"
   },
   "next": {
     "title": "Voice-to-Action Systems",
-    "permalink": "/Physical-ai-text-book/docs/vision-language-action/chapter-1-voice-to-action"
+    "permalink": "/ur/docs/vision-language-action/chapter-1-voice-to-action"
   }
 }

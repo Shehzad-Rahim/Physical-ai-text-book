@@ -1,137 +1,94 @@
 {
-  "/Physical-ai-text-book/__docusaurus/debug-72e": {
-    "__comp": "__comp---theme-debug-config-23-a-2ff",
+  "/ur/docs-083": {
+    "__comp": "5e95c892",
     "__context": {
-      "plugin": "plugin---physical-ai-text-book-docusaurus-debug-962-56b"
+      "plugin": "4861ca20"
     }
   },
-  "/Physical-ai-text-book/__docusaurus/debug/config-32b": {
-    "__comp": "__comp---theme-debug-config-23-a-2ff",
-    "__context": {
-      "plugin": "plugin---physical-ai-text-book-docusaurus-debug-962-56b"
-    }
+  "/ur/docs-92e": {
+    "__comp": "a7bd4aaa",
+    "version": "935f2afb"
   },
-  "/Physical-ai-text-book/__docusaurus/debug/content-692": {
-    "__comp": "__comp---theme-debug-contentba-8-ce7",
+  "/ur/docs-830": {
+    "__comp": "a94703ab"
+  },
+  "/ur/docs/digital-twin/-fdb": {
+    "__comp": "17896441",
+    "content": "cd91a7ba"
+  },
+  "/ur/docs/digital-twin/chapter-1-digital-twins-011": {
+    "__comp": "17896441",
+    "content": "6ec1ae6a"
+  },
+  "/ur/docs/digital-twin/chapter-2-gazebo-sim-b2c": {
+    "__comp": "17896441",
+    "content": "dd2cf82d"
+  },
+  "/ur/docs/digital-twin/chapter-3-unity-env-81c": {
+    "__comp": "17896441",
+    "content": "0664343e"
+  },
+  "/ur/docs/digital-twin/chapter-4-sensor-sim-5fb": {
+    "__comp": "17896441",
+    "content": "a2d18f6a"
+  },
+  "/ur/docs/intro-7af": {
+    "__comp": "17896441",
+    "content": "0e384e19"
+  },
+  "/ur/docs/perception/-5c0": {
+    "__comp": "17896441",
+    "content": "a98de815"
+  },
+  "/ur/docs/perception/chapter-1-intro-perception-477": {
+    "__comp": "17896441",
+    "content": "5d27f9dc"
+  },
+  "/ur/docs/perception/chapter-2-vision-systems-4b7": {
+    "__comp": "17896441",
+    "content": "fcc40ec1"
+  },
+  "/ur/docs/perception/chapter-3-sensor-fusion-cd1": {
+    "__comp": "17896441",
+    "content": "e5efa1d1"
+  },
+  "/ur/docs/ros2/-64a": {
+    "__comp": "17896441",
+    "content": "a96b59cb"
+  },
+  "/ur/docs/ros2/chapter-1-intro-ros2-5eb": {
+    "__comp": "17896441",
+    "content": "a595dbd6"
+  },
+  "/ur/docs/ros2/chapter-2-nodes-integration-f9d": {
+    "__comp": "17896441",
+    "content": "1f6e4c96"
+  },
+  "/ur/docs/ros2/chapter-3-urdf-modeling-cf2": {
+    "__comp": "17896441",
+    "content": "1b5a0042"
+  },
+  "/ur/docs/vision-language-action/-094": {
+    "__comp": "17896441",
+    "content": "b8b4eef9"
+  },
+  "/ur/docs/vision-language-action/chapter-1-voice-to-action-4d9": {
+    "__comp": "17896441",
+    "content": "2252294d"
+  },
+  "/ur/docs/vision-language-action/chapter-2-cognitive-planning-b85": {
+    "__comp": "17896441",
+    "content": "0f7c8707"
+  },
+  "/ur/docs/vision-language-action/chapter-3-autonomous-humanoid-6ec": {
+    "__comp": "17896441",
+    "content": "a2fd6d14"
+  },
+  "/ur/-3f1": {
+    "__comp": "c4f5d8e4",
     "__context": {
-      "plugin": "plugin---physical-ai-text-book-docusaurus-debug-962-56b"
+      "plugin": "9b6e3ff6"
     },
-    "allContent": "allContent---physical-ai-text-book-docusaurus-debug-content-246-025"
-  },
-  "/Physical-ai-text-book/__docusaurus/debug/globalData-fdc": {
-    "__comp": "__comp---theme-debug-global-dataede-0fa",
-    "__context": {
-      "plugin": "plugin---physical-ai-text-book-docusaurus-debug-962-56b"
-    }
-  },
-  "/Physical-ai-text-book/__docusaurus/debug/metadata-71f": {
-    "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
-    "__context": {
-      "plugin": "plugin---physical-ai-text-book-docusaurus-debug-962-56b"
-    }
-  },
-  "/Physical-ai-text-book/__docusaurus/debug/registry-c3e": {
-    "__comp": "__comp---theme-debug-registry-679-501",
-    "__context": {
-      "plugin": "plugin---physical-ai-text-book-docusaurus-debug-962-56b"
-    }
-  },
-  "/Physical-ai-text-book/__docusaurus/debug/routes-2a8": {
-    "__comp": "__comp---theme-debug-routes-946-699",
-    "__context": {
-      "plugin": "plugin---physical-ai-text-book-docusaurus-debug-962-56b"
-    }
-  },
-  "/Physical-ai-text-book/docs-fb7": {
-    "__comp": "__comp---theme-docs-root-5-e-9-0b6",
-    "__context": {
-      "plugin": "plugin---physical-ai-text-book-docs-486-8fd"
-    }
-  },
-  "/Physical-ai-text-book/docs-949": {
-    "__comp": "__comp---theme-doc-version-roota-7-b-5de",
-    "version": "version---physical-ai-text-book-docs-935-a2d"
-  },
-  "/Physical-ai-text-book/docs-fab": {
-    "__comp": "__comp---theme-doc-roota-94-67a"
-  },
-  "/Physical-ai-text-book/docs/digital-twin/-583": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---physical-ai-text-book-docs-digital-twin-cd-9-fd7"
-  },
-  "/Physical-ai-text-book/docs/digital-twin/chapter-1-digital-twins-187": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---physical-ai-text-book-docs-digital-twin-chapter-1-digital-twins-6-ec-7a2"
-  },
-  "/Physical-ai-text-book/docs/digital-twin/chapter-2-gazebo-sim-9e5": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---physical-ai-text-book-docs-digital-twin-chapter-2-gazebo-simdd-2-480"
-  },
-  "/Physical-ai-text-book/docs/digital-twin/chapter-3-unity-env-b8b": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---physical-ai-text-book-docs-digital-twin-chapter-3-unity-env-066-8ee"
-  },
-  "/Physical-ai-text-book/docs/digital-twin/chapter-4-sensor-sim-3a6": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---physical-ai-text-book-docs-digital-twin-chapter-4-sensor-sima-2-d-786"
-  },
-  "/Physical-ai-text-book/docs/intro-e42": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---physical-ai-text-book-docs-intro-0-e-3-9d2"
-  },
-  "/Physical-ai-text-book/docs/perception/-77b": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---physical-ai-text-book-docs-perception-a-98-e7a"
-  },
-  "/Physical-ai-text-book/docs/perception/chapter-1-intro-perception-ba5": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---physical-ai-text-book-docs-perception-chapter-1-intro-perception-5-d-2-a06"
-  },
-  "/Physical-ai-text-book/docs/perception/chapter-2-vision-systems-c99": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---physical-ai-text-book-docs-perception-chapter-2-vision-systemsfcc-a33"
-  },
-  "/Physical-ai-text-book/docs/perception/chapter-3-sensor-fusion-bf6": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---physical-ai-text-book-docs-perception-chapter-3-sensor-fusione-5-e-9a0"
-  },
-  "/Physical-ai-text-book/docs/ros2/-27f": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---physical-ai-text-book-docs-ros-2-a-96-090"
-  },
-  "/Physical-ai-text-book/docs/ros2/chapter-1-intro-ros2-74d": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---physical-ai-text-book-docs-ros-2-chapter-1-intro-ros-2-a-59-d20"
-  },
-  "/Physical-ai-text-book/docs/ros2/chapter-2-nodes-integration-f01": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---physical-ai-text-book-docs-ros-2-chapter-2-nodes-integration-1-f-6-6ec"
-  },
-  "/Physical-ai-text-book/docs/ros2/chapter-3-urdf-modeling-85d": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---physical-ai-text-book-docs-ros-2-chapter-3-urdf-modeling-1-b-5-ea8"
-  },
-  "/Physical-ai-text-book/docs/vision-language-action/-92c": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---physical-ai-text-book-docs-vision-language-action-b-8-b-03c"
-  },
-  "/Physical-ai-text-book/docs/vision-language-action/chapter-1-voice-to-action-378": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---physical-ai-text-book-docs-vision-language-action-chapter-1-voice-to-action-225-c0a"
-  },
-  "/Physical-ai-text-book/docs/vision-language-action/chapter-2-cognitive-planning-90c": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---physical-ai-text-book-docs-vision-language-action-chapter-2-cognitive-planning-0-f-7-04d"
-  },
-  "/Physical-ai-text-book/docs/vision-language-action/chapter-3-autonomous-humanoid-900": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---physical-ai-text-book-docs-vision-language-action-chapter-3-autonomous-humanoida-2-f-936"
-  },
-  "/Physical-ai-text-book/-2e2": {
-    "__comp": "__comp---site-src-pages-index-jsc-4-f-f99",
-    "__context": {
-      "plugin": "plugin---physical-ai-text-book-9-b-6-271"
-    },
-    "config": "config---physical-ai-text-book-5-e-9-f12"
+    "config": "5e9f5e1a"
   }
 }

@@ -20,7 +20,7 @@ function HomepageHeader() {
         <div className={clsx(styles.cta, styles.delay3)}>
           <a
             className="button button--secondary button--lg"
-            href="/Physical-ai-text-book/docs/intro"
+            href="/docs/intro"
             aria-label="Start Reading - Navigate to documentation introduction"
             tabIndex="0">
             Start Reading <span className={styles.arrow} aria-hidden="true">→</span>

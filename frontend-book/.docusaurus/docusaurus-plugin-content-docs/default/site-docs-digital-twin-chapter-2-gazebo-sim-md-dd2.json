@@ -5,10 +5,10 @@
   "source": "@site/docs/digital-twin/chapter-2-gazebo-sim.md",
   "sourceDirName": "digital-twin",
   "slug": "/digital-twin/chapter-2-gazebo-sim",
-  "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-2-gazebo-sim",
+  "permalink": "/ur/docs/digital-twin/chapter-2-gazebo-sim",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/digital-twin/chapter-2-gazebo-sim.md",
+  "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs/digital-twin/chapter-2-gazebo-sim.md",
   "tags": [],
   "version": "current",
   "frontMatter": {
@@ -18,10 +18,10 @@
   "sidebar": "tutorialSidebar",
   "previous": {
     "title": "Digital Twins for Physical AI",
-    "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-1-digital-twins"
+    "permalink": "/ur/docs/digital-twin/chapter-1-digital-twins"
   },
   "next": {
     "title": "High-Fidelity Environments with Unity",
-    "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-3-unity-env"
+    "permalink": "/ur/docs/digital-twin/chapter-3-unity-env"
   }
 }

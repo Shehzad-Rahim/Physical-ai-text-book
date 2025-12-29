@@ -5,10 +5,10 @@
   "source": "@site/docs/vision-language-action/chapter-1-voice-to-action.md",
   "sourceDirName": "vision-language-action",
   "slug": "/vision-language-action/chapter-1-voice-to-action",
-  "permalink": "/Physical-ai-text-book/docs/vision-language-action/chapter-1-voice-to-action",
+  "permalink": "/ur/docs/vision-language-action/chapter-1-voice-to-action",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/vision-language-action/chapter-1-voice-to-action.md",
+  "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs/vision-language-action/chapter-1-voice-to-action.md",
   "tags": [],
   "version": "current",
   "frontMatter": {
@@ -18,10 +18,10 @@
   "sidebar": "tutorialSidebar",
   "previous": {
     "title": "Vision-Language-Action (VLA)",
-    "permalink": "/Physical-ai-text-book/docs/vision-language-action/"
+    "permalink": "/ur/docs/vision-language-action/"
   },
   "next": {
     "title": "Cognitive Planning in VLA Systems",
-    "permalink": "/Physical-ai-text-book/docs/vision-language-action/chapter-2-cognitive-planning"
+    "permalink": "/ur/docs/vision-language-action/chapter-2-cognitive-planning"
   }
 }

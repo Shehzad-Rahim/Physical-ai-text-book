@@ -47,4 +47,4 @@ This project follows the Specification-Driven Development (SDD) methodology. All
 
 ## License
 
-This project is licensed under the terms specified in the repository.
+This project is licensed under the terms specified in the repository..

@@ -5,10 +5,10 @@
   "source": "@site/docs/vision-language-action/chapter-2-cognitive-planning.md",
   "sourceDirName": "vision-language-action",
   "slug": "/vision-language-action/chapter-2-cognitive-planning",
-  "permalink": "/Physical-ai-text-book/docs/vision-language-action/chapter-2-cognitive-planning",
+  "permalink": "/ur/docs/vision-language-action/chapter-2-cognitive-planning",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/vision-language-action/chapter-2-cognitive-planning.md",
+  "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs/vision-language-action/chapter-2-cognitive-planning.md",
   "tags": [],
   "version": "current",
   "frontMatter": {
@@ -18,10 +18,10 @@
   "sidebar": "tutorialSidebar",
   "previous": {
     "title": "Voice-to-Action Systems",
-    "permalink": "/Physical-ai-text-book/docs/vision-language-action/chapter-1-voice-to-action"
+    "permalink": "/ur/docs/vision-language-action/chapter-1-voice-to-action"
   },
   "next": {
     "title": "Autonomous Humanoid Control",
-    "permalink": "/Physical-ai-text-book/docs/vision-language-action/chapter-3-autonomous-humanoid"
+    "permalink": "/ur/docs/vision-language-action/chapter-3-autonomous-humanoid"
   }
 }

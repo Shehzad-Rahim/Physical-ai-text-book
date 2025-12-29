@@ -9,10 +9,10 @@
           "badge": false,
           "noIndex": false,
           "className": "docs-version-current",
-          "path": "/Physical-ai-text-book/docs",
-          "tagsPath": "/Physical-ai-text-book/docs/tags",
-          "editUrl": "https://github.com/your-username/your-repo/edit/main/docs",
-          "editUrlLocalized": "https://github.com/your-username/your-repo/edit/main/i18n/en/docusaurus-plugin-content-docs/current",
+          "path": "/docs",
+          "tagsPath": "/docs/tags",
+          "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs",
+          "editUrlLocalized": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/i18n/en/docusaurus-plugin-content-docs/current",
           "isLast": true,
           "routePriority": -1,
           "sidebarFilePath": "C:\\Users\\Fine Gallery\\OneDrive\\Desktop\\Physical-ai-text-book\\frontend-book\\sidebars.js",
@@ -26,10 +26,10 @@
               "source": "@site/docs/digital-twin/chapter-1-digital-twins.md",
               "sourceDirName": "digital-twin",
               "slug": "/digital-twin/chapter-1-digital-twins",
-              "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-1-digital-twins",
+              "permalink": "/docs/digital-twin/chapter-1-digital-twins",
               "draft": false,
               "unlisted": false,
-              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/digital-twin/chapter-1-digital-twins.md",
+              "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs/digital-twin/chapter-1-digital-twins.md",
               "tags": [],
               "version": "current",
               "frontMatter": {
@@ -39,11 +39,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "The Digital Twin (Gazebo & Unity)",
-                "permalink": "/Physical-ai-text-book/docs/digital-twin/"
+                "permalink": "/docs/digital-twin/"
               },
               "next": {
                 "title": "Physics Simulation with Gazebo",
-                "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-2-gazebo-sim"
+                "permalink": "/docs/digital-twin/chapter-2-gazebo-sim"
               }
             },
             {
@@ -53,10 +53,10 @@
               "source": "@site/docs/digital-twin/chapter-2-gazebo-sim.md",
               "sourceDirName": "digital-twin",
               "slug": "/digital-twin/chapter-2-gazebo-sim",
-              "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-2-gazebo-sim",
+              "permalink": "/docs/digital-twin/chapter-2-gazebo-sim",
               "draft": false,
               "unlisted": false,
-              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/digital-twin/chapter-2-gazebo-sim.md",
+              "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs/digital-twin/chapter-2-gazebo-sim.md",
               "tags": [],
               "version": "current",
               "frontMatter": {
@@ -66,11 +66,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Digital Twins for Physical AI",
-                "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-1-digital-twins"
+                "permalink": "/docs/digital-twin/chapter-1-digital-twins"
               },
               "next": {
                 "title": "High-Fidelity Environments with Unity",
-                "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-3-unity-env"
+                "permalink": "/docs/digital-twin/chapter-3-unity-env"
               }
             },
             {
@@ -80,10 +80,10 @@
               "source": "@site/docs/digital-twin/chapter-3-unity-env.md",
               "sourceDirName": "digital-twin",
               "slug": "/digital-twin/chapter-3-unity-env",
-              "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-3-unity-env",
+              "permalink": "/docs/digital-twin/chapter-3-unity-env",
               "draft": false,
               "unlisted": false,
-              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/digital-twin/chapter-3-unity-env.md",
+              "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs/digital-twin/chapter-3-unity-env.md",
               "tags": [],
               "version": "current",
               "frontMatter": {
@@ -93,11 +93,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Physics Simulation with Gazebo",
-                "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-2-gazebo-sim"
+                "permalink": "/docs/digital-twin/chapter-2-gazebo-sim"
               },
               "next": {
                 "title": "Simulating Sensors (LiDAR, Depth Cameras, IMUs)",
-                "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-4-sensor-sim"
+                "permalink": "/docs/digital-twin/chapter-4-sensor-sim"
               }
             },
             {
@@ -107,10 +107,10 @@
               "source": "@site/docs/digital-twin/chapter-4-sensor-sim.md",
               "sourceDirName": "digital-twin",
               "slug": "/digital-twin/chapter-4-sensor-sim",
-              "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-4-sensor-sim",
+              "permalink": "/docs/digital-twin/chapter-4-sensor-sim",
               "draft": false,
               "unlisted": false,
-              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/digital-twin/chapter-4-sensor-sim.md",
+              "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs/digital-twin/chapter-4-sensor-sim.md",
               "tags": [],
               "version": "current",
               "frontMatter": {
@@ -120,11 +120,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "High-Fidelity Environments with Unity",
-                "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-3-unity-env"
+                "permalink": "/docs/digital-twin/chapter-3-unity-env"
               },
               "next": {
                 "title": "Perception for Physical AI",
-                "permalink": "/Physical-ai-text-book/docs/perception/"
+                "permalink": "/docs/perception/"
               }
             },
             {
@@ -134,10 +134,10 @@
               "source": "@site/docs/digital-twin/index.md",
               "sourceDirName": "digital-twin",
               "slug": "/digital-twin/",
-              "permalink": "/Physical-ai-text-book/docs/digital-twin/",
+              "permalink": "/docs/digital-twin/",
               "draft": false,
               "unlisted": false,
-              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/digital-twin/index.md",
+              "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs/digital-twin/index.md",
               "tags": [],
               "version": "current",
               "frontMatter": {
@@ -148,11 +148,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Introduction",
-                "permalink": "/Physical-ai-text-book/docs/intro"
+                "permalink": "/docs/intro"
               },
               "next": {
                 "title": "Digital Twins for Physical AI",
-                "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-1-digital-twins"
+                "permalink": "/docs/digital-twin/chapter-1-digital-twins"
               }
             },
             {
@@ -162,10 +162,10 @@
               "source": "@site/docs/intro.md",
               "sourceDirName": ".",
               "slug": "/intro",
-              "permalink": "/Physical-ai-text-book/docs/intro",
+              "permalink": "/docs/intro",
               "draft": false,
               "unlisted": false,
-              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/intro.md",
+              "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs/intro.md",
               "tags": [],
               "version": "current",
               "sidebarPosition": 1,
@@ -175,7 +175,7 @@
               "sidebar": "tutorialSidebar",
               "next": {
                 "title": "Introduction",
-                "permalink": "/Physical-ai-text-book/docs/intro"
+                "permalink": "/docs/intro"
               }
             },
             {
@@ -185,10 +185,10 @@
               "source": "@site/docs/perception/chapter-1-intro-perception.md",
               "sourceDirName": "perception",
               "slug": "/perception/chapter-1-intro-perception",
-              "permalink": "/Physical-ai-text-book/docs/perception/chapter-1-intro-perception",
+              "permalink": "/docs/perception/chapter-1-intro-perception",
               "draft": false,
               "unlisted": false,
-              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/perception/chapter-1-intro-perception.md",
+              "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs/perception/chapter-1-intro-perception.md",
               "tags": [],
               "version": "current",
               "frontMatter": {
@@ -199,11 +199,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Perception for Physical AI",
-                "permalink": "/Physical-ai-text-book/docs/perception/"
+                "permalink": "/docs/perception/"
               },
               "next": {
                 "title": "Vision Systems: Cameras & Depth Sensing",
-                "permalink": "/Physical-ai-text-book/docs/perception/chapter-2-vision-systems"
+                "permalink": "/docs/perception/chapter-2-vision-systems"
               }
             },
             {
@@ -213,10 +213,10 @@
               "source": "@site/docs/perception/chapter-2-vision-systems.md",
               "sourceDirName": "perception",
               "slug": "/perception/chapter-2-vision-systems",
-              "permalink": "/Physical-ai-text-book/docs/perception/chapter-2-vision-systems",
+              "permalink": "/docs/perception/chapter-2-vision-systems",
               "draft": false,
               "unlisted": false,
-              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/perception/chapter-2-vision-systems.md",
+              "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs/perception/chapter-2-vision-systems.md",
               "tags": [],
               "version": "current",
               "frontMatter": {
@@ -227,11 +227,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Introduction to Robot Perception",
-                "permalink": "/Physical-ai-text-book/docs/perception/chapter-1-intro-perception"
+                "permalink": "/docs/perception/chapter-1-intro-perception"
               },
               "next": {
                 "title": "Sensor Fusion for Embodied Intelligence",
-                "permalink": "/Physical-ai-text-book/docs/perception/chapter-3-sensor-fusion"
+                "permalink": "/docs/perception/chapter-3-sensor-fusion"
               }
             },
             {
@@ -241,10 +241,10 @@
               "source": "@site/docs/perception/chapter-3-sensor-fusion.md",
               "sourceDirName": "perception",
               "slug": "/perception/chapter-3-sensor-fusion",
-              "permalink": "/Physical-ai-text-book/docs/perception/chapter-3-sensor-fusion",
+              "permalink": "/docs/perception/chapter-3-sensor-fusion",
               "draft": false,
               "unlisted": false,
-              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/perception/chapter-3-sensor-fusion.md",
+              "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs/perception/chapter-3-sensor-fusion.md",
               "tags": [],
               "version": "current",
               "frontMatter": {
@@ -255,11 +255,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Vision Systems: Cameras & Depth Sensing",
-                "permalink": "/Physical-ai-text-book/docs/perception/chapter-2-vision-systems"
+                "permalink": "/docs/perception/chapter-2-vision-systems"
               },
               "next": {
                 "title": "The Robotic Nervous System (ROS 2)",
-                "permalink": "/Physical-ai-text-book/docs/ros2/"
+                "permalink": "/docs/ros2/"
               }
             },
             {
@@ -269,10 +269,10 @@
               "source": "@site/docs/perception/index.md",
               "sourceDirName": "perception",
               "slug": "/perception/",
-              "permalink": "/Physical-ai-text-book/docs/perception/",
+              "permalink": "/docs/perception/",
               "draft": false,
               "unlisted": false,
-              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/perception/index.md",
+              "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs/perception/index.md",
               "tags": [],
               "version": "current",
               "frontMatter": {
@@ -283,11 +283,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Simulating Sensors (LiDAR, Depth Cameras, IMUs)",
-                "permalink": "/Physical-ai-text-book/docs/digital-twin/chapter-4-sensor-sim"
+                "permalink": "/docs/digital-twin/chapter-4-sensor-sim"
               },
               "next": {
                 "title": "Introduction to Robot Perception",
-                "permalink": "/Physical-ai-text-book/docs/perception/chapter-1-intro-perception"
+                "permalink": "/docs/perception/chapter-1-intro-perception"
               }
             },
             {
@@ -297,10 +297,10 @@
               "source": "@site/docs/ros2/chapter-1-intro-ros2.md",
               "sourceDirName": "ros2",
               "slug": "/ros2/chapter-1-intro-ros2",
-              "permalink": "/Physical-ai-text-book/docs/ros2/chapter-1-intro-ros2",
+              "permalink": "/docs/ros2/chapter-1-intro-ros2",
               "draft": false,
               "unlisted": false,
-              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/ros2/chapter-1-intro-ros2.md",
+              "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs/ros2/chapter-1-intro-ros2.md",
               "tags": [],
               "version": "current",
               "frontMatter": {
@@ -310,11 +310,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "The Robotic Nervous System (ROS 2)",
-                "permalink": "/Physical-ai-text-book/docs/ros2/"
+                "permalink": "/docs/ros2/"
               },
               "next": {
                 "title": "ROS 2 Nodes and Python Agent Integration",
-                "permalink": "/Physical-ai-text-book/docs/ros2/chapter-2-nodes-integration"
+                "permalink": "/docs/ros2/chapter-2-nodes-integration"
               }
             },
             {
@@ -324,10 +324,10 @@
               "source": "@site/docs/ros2/chapter-2-nodes-integration.md",
               "sourceDirName": "ros2",
               "slug": "/ros2/chapter-2-nodes-integration",
-              "permalink": "/Physical-ai-text-book/docs/ros2/chapter-2-nodes-integration",
+              "permalink": "/docs/ros2/chapter-2-nodes-integration",
               "draft": false,
               "unlisted": false,
-              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/ros2/chapter-2-nodes-integration.md",
+              "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs/ros2/chapter-2-nodes-integration.md",
               "tags": [],
               "version": "current",
               "frontMatter": {
@@ -337,11 +337,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Introduction to ROS 2 for Physical AI",
-                "permalink": "/Physical-ai-text-book/docs/ros2/chapter-1-intro-ros2"
+                "permalink": "/docs/ros2/chapter-1-intro-ros2"
               },
               "next": {
                 "title": "Modeling the Humanoid with URDF",
-                "permalink": "/Physical-ai-text-book/docs/ros2/chapter-3-urdf-modeling"
+                "permalink": "/docs/ros2/chapter-3-urdf-modeling"
               }
             },
             {
@@ -351,10 +351,10 @@
               "source": "@site/docs/ros2/chapter-3-urdf-modeling.md",
               "sourceDirName": "ros2",
               "slug": "/ros2/chapter-3-urdf-modeling",
-              "permalink": "/Physical-ai-text-book/docs/ros2/chapter-3-urdf-modeling",
+              "permalink": "/docs/ros2/chapter-3-urdf-modeling",
               "draft": false,
               "unlisted": false,
-              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/ros2/chapter-3-urdf-modeling.md",
+              "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs/ros2/chapter-3-urdf-modeling.md",
               "tags": [],
               "version": "current",
               "frontMatter": {
@@ -364,11 +364,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "ROS 2 Nodes and Python Agent Integration",
-                "permalink": "/Physical-ai-text-book/docs/ros2/chapter-2-nodes-integration"
+                "permalink": "/docs/ros2/chapter-2-nodes-integration"
               },
               "next": {
                 "title": "Vision-Language-Action (VLA)",
-                "permalink": "/Physical-ai-text-book/docs/vision-language-action/"
+                "permalink": "/docs/vision-language-action/"
               }
             },
             {
@@ -378,10 +378,10 @@
               "source": "@site/docs/ros2/index.md",
               "sourceDirName": "ros2",
               "slug": "/ros2/",
-              "permalink": "/Physical-ai-text-book/docs/ros2/",
+              "permalink": "/docs/ros2/",
               "draft": false,
               "unlisted": false,
-              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/ros2/index.md",
+              "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs/ros2/index.md",
               "tags": [],
               "version": "current",
               "frontMatter": {
@@ -392,11 +392,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Sensor Fusion for Embodied Intelligence",
-                "permalink": "/Physical-ai-text-book/docs/perception/chapter-3-sensor-fusion"
+                "permalink": "/docs/perception/chapter-3-sensor-fusion"
               },
               "next": {
                 "title": "Introduction to ROS 2 for Physical AI",
-                "permalink": "/Physical-ai-text-book/docs/ros2/chapter-1-intro-ros2"
+                "permalink": "/docs/ros2/chapter-1-intro-ros2"
               }
             },
             {
@@ -406,10 +406,10 @@
               "source": "@site/docs/vision-language-action/chapter-1-voice-to-action.md",
               "sourceDirName": "vision-language-action",
               "slug": "/vision-language-action/chapter-1-voice-to-action",
-              "permalink": "/Physical-ai-text-book/docs/vision-language-action/chapter-1-voice-to-action",
+              "permalink": "/docs/vision-language-action/chapter-1-voice-to-action",
               "draft": false,
               "unlisted": false,
-              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/vision-language-action/chapter-1-voice-to-action.md",
+              "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs/vision-language-action/chapter-1-voice-to-action.md",
               "tags": [],
               "version": "current",
               "frontMatter": {
@@ -419,11 +419,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Vision-Language-Action (VLA)",
-                "permalink": "/Physical-ai-text-book/docs/vision-language-action/"
+                "permalink": "/docs/vision-language-action/"
               },
               "next": {
                 "title": "Cognitive Planning in VLA Systems",
-                "permalink": "/Physical-ai-text-book/docs/vision-language-action/chapter-2-cognitive-planning"
+                "permalink": "/docs/vision-language-action/chapter-2-cognitive-planning"
               }
             },
             {
@@ -433,10 +433,10 @@
               "source": "@site/docs/vision-language-action/chapter-2-cognitive-planning.md",
               "sourceDirName": "vision-language-action",
               "slug": "/vision-language-action/chapter-2-cognitive-planning",
-              "permalink": "/Physical-ai-text-book/docs/vision-language-action/chapter-2-cognitive-planning",
+              "permalink": "/docs/vision-language-action/chapter-2-cognitive-planning",
               "draft": false,
               "unlisted": false,
-              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/vision-language-action/chapter-2-cognitive-planning.md",
+              "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs/vision-language-action/chapter-2-cognitive-planning.md",
               "tags": [],
               "version": "current",
               "frontMatter": {
@@ -446,11 +446,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Voice-to-Action Systems",
-                "permalink": "/Physical-ai-text-book/docs/vision-language-action/chapter-1-voice-to-action"
+                "permalink": "/docs/vision-language-action/chapter-1-voice-to-action"
               },
               "next": {
                 "title": "Autonomous Humanoid Control",
-                "permalink": "/Physical-ai-text-book/docs/vision-language-action/chapter-3-autonomous-humanoid"
+                "permalink": "/docs/vision-language-action/chapter-3-autonomous-humanoid"
               }
             },
             {
@@ -460,10 +460,10 @@
               "source": "@site/docs/vision-language-action/chapter-3-autonomous-humanoid.md",
               "sourceDirName": "vision-language-action",
               "slug": "/vision-language-action/chapter-3-autonomous-humanoid",
-              "permalink": "/Physical-ai-text-book/docs/vision-language-action/chapter-3-autonomous-humanoid",
+              "permalink": "/docs/vision-language-action/chapter-3-autonomous-humanoid",
               "draft": false,
               "unlisted": false,
-              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/vision-language-action/chapter-3-autonomous-humanoid.md",
+              "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs/vision-language-action/chapter-3-autonomous-humanoid.md",
               "tags": [],
               "version": "current",
               "frontMatter": {
@@ -473,7 +473,7 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Cognitive Planning in VLA Systems",
-                "permalink": "/Physical-ai-text-book/docs/vision-language-action/chapter-2-cognitive-planning"
+                "permalink": "/docs/vision-language-action/chapter-2-cognitive-planning"
               }
             },
             {
@@ -483,10 +483,10 @@
               "source": "@site/docs/vision-language-action/index.md",
               "sourceDirName": "vision-language-action",
               "slug": "/vision-language-action/",
-              "permalink": "/Physical-ai-text-book/docs/vision-language-action/",
+              "permalink": "/docs/vision-language-action/",
               "draft": false,
               "unlisted": false,
-              "editUrl": "https://github.com/your-username/your-repo/edit/main/docs/vision-language-action/index.md",
+              "editUrl": "https://github.com/Shehzad-Rahim/Physical-ai-text-book/edit/main/docs/vision-language-action/index.md",
               "tags": [],
               "version": "current",
               "frontMatter": {
@@ -496,11 +496,11 @@
               "sidebar": "tutorialSidebar",
               "previous": {
                 "title": "Modeling the Humanoid with URDF",
-                "permalink": "/Physical-ai-text-book/docs/ros2/chapter-3-urdf-modeling"
+                "permalink": "/docs/ros2/chapter-3-urdf-modeling"
               },
               "next": {
                 "title": "Voice-to-Action Systems",
-                "permalink": "/Physical-ai-text-book/docs/vision-language-action/chapter-1-voice-to-action"
+                "permalink": "/docs/vision-language-action/chapter-1-voice-to-action"
               }
             }
           ],
@@ -641,7 +641,7 @@
       "blogPosts": [],
       "blogListPaginated": [],
       "blogTags": {},
-      "blogTagsListPath": "/Physical-ai-text-book/blog/tags",
+      "blogTagsListPath": "/blog/tags",
       "blogTagsPaginated": []
     }
   },
@@ -649,7 +649,7 @@
     "default": [
       {
         "type": "jsx",
-        "permalink": "/Physical-ai-text-book/",
+        "permalink": "/",
         "source": "@site/src/pages/index.js"
       }
     ]
